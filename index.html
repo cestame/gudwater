@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GUD water — it’s all the same water</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Caveat:wght@500;700&family=DM+Sans:wght@400;700&display=swap">
+<style>
+:root {
+  --paper: #FAF7F0; --ink: #17171B; --soft: #4A4A52; --blue: #2C6BE0; --red: #D24E36;
+  --pale: #E7EEF8; --sticker: #FFFDF8; --water: #DCE7F6;
+  --bagel: 'Bagel Fat One', 'Trebuchet MS', sans-serif;
+  --hand: 'Caveat', 'Brush Script MT', cursive;
+  --sans: 'DM Sans', Arial, sans-serif;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; background: #0E0E11; overflow: hidden; font-family: var(--sans); color: var(--ink); }
+
+/* ---------- stage ---------- */
+#stage { position: absolute; left: 50%; top: 50%; width: 1920px; height: 1080px; overflow: hidden; background: var(--paper); transform-origin: center; cursor: pointer; }
+#shaker { position: absolute; inset: 0; }
+#shaker.shake { animation: shake 320ms cubic-bezier(.3,.7,.4,1); }
+@keyframes shake {
+  0% { transform: translate(0,0) rotate(0); }
+  20% { transform: translate(-9px, 7px) rotate(-.35deg); }
+  45% { transform: translate(7px, -5px) rotate(.25deg); }
+  70% { transform: translate(-4px, 3px) rotate(-.1deg); }
+  100% { transform: translate(0,0) rotate(0); }
+}
+
+.slide { position: absolute; inset: 0; padding: 128px; display: flex; flex-direction: column; background: var(--paper); visibility: hidden; overflow: hidden; }
+.slide.active { visibility: visible; }
+.slide.blue { background: var(--blue); color: var(--paper); }
+.slide.pale { background: var(--pale); }
+.slide.dark { background: var(--ink); color: var(--paper); }
+.slide.white { background: #FFFFFF; }
+.slide.center { justify-content: center; align-items: center; text-align: center; }
+
+h1, h2 { font-family: var(--bagel); font-weight: 400; margin: 0; line-height: 1; }
+h1 { font-size: 160px; }
+h2 { font-size: 84px; }
+h3 { font-family: var(--sans); font-weight: 700; font-size: 40px; margin: 0; line-height: 1.15; }
+p { margin: 0; }
+.hand { font-family: var(--hand); font-weight: 700; color: var(--blue); line-height: 1.05; }
+.light { color: var(--paper); }
+
+/* ---------- stickers ---------- */
+.stk { position: absolute; transform: rotate(var(--r, 0deg)); }
+.sk { display: inline-flex; align-items: center; justify-content: center; background: var(--sticker); border: 5px solid var(--ink); border-radius: 28px; padding: 12px; box-shadow: 6px 8px 0 rgba(23,23,27,.18); }
+.w { font-family: var(--bagel); font-weight: 400; font-size: 40px; line-height: 1; white-space: nowrap; padding: 8px 18px; color: var(--ink); }
+.w.big { font-size: 96px; padding: 10px 28px; }
+.blue-t { color: var(--blue); }
+.red-t { color: var(--red); }
+
+/* ---------- timed animations (JS sets animation-delay from data-at) ---------- */
+[data-a] { opacity: 0; }
+.on [data-a] { animation-fill-mode: both; animation-timing-function: cubic-bezier(.2,.8,.2,1); }
+.on [data-a="rise"]   { animation-name: rise;   animation-duration: 700ms; }
+.on [data-a="pop"]    { animation-name: pop;    animation-duration: 620ms; animation-timing-function: cubic-bezier(.3,1.6,.5,1); }
+.on [data-a="drop"]   { animation-name: drop;   animation-duration: 800ms; animation-timing-function: cubic-bezier(.3,1.4,.5,1); }
+.on [data-a="slap"]   { animation-name: slap;   animation-duration: 520ms; }
+.on [data-a="write"]  { animation-name: write;  animation-duration: 900ms; animation-timing-function: cubic-bezier(.5,0,.3,1); }
+.on [data-a="zoomin"] { animation-name: zoomin; animation-duration: 1500ms; }
+.on [data-a="slam"]   { animation-name: slam;   animation-duration: 650ms; animation-timing-function: cubic-bezier(.5,0,.6,1.4); }
+.on [data-a="rain"]   { animation-name: rain;   animation-duration: 900ms; animation-timing-function: cubic-bezier(.35,1.3,.5,1); }
+.on [data-a="slidein"]{ animation-name: slidein;animation-duration: 1000ms; }
+.on [data-a="fade"]   { animation-name: fade;   animation-duration: 600ms; }
+[data-a="peel"] { opacity: 1; }
+.on [data-a="peel"]   { animation-name: peel;   animation-duration: 1500ms; animation-timing-function: cubic-bezier(.5,0,.75,.4); }
+
+@keyframes rise   { from { opacity: 0; transform: translateY(40px); } to { opacity: 1; transform: none; } }
+@keyframes fade   { from { opacity: 0; } to { opacity: 1; } }
+@keyframes pop    { from { opacity: 0; transform: scale(.4) rotate(-8deg); } to { opacity: 1; transform: none; } }
+@keyframes drop   { from { opacity: 0; transform: translateY(-700px) rotate(-10deg); } to { opacity: 1; transform: none; } }
+@keyframes slap {
+  0%   { opacity: 0; transform: translateY(-50px) scale(1.9) rotate(-6deg); filter: blur(2px); }
+  50%  { opacity: 1; transform: translateY(0) scale(.9) rotate(0); filter: blur(0); }
+  72%  { transform: scale(1.06); }
+  100% { opacity: 1; transform: scale(1); }
+}
+@keyframes write  { from { opacity: 1; clip-path: inset(-20% 100% -20% 0); } to { opacity: 1; clip-path: inset(-20% -5% -20% 0); } }
+@keyframes zoomin { from { opacity: 0; transform: translateY(160px) scale(1.45) rotate(4deg); } to { opacity: 1; transform: none; } }
+@keyframes slam   { 0% { opacity: 0; transform: scale(3.2) rotate(-6deg); } 60% { opacity: 1; transform: scale(.94); } 100% { opacity: 1; transform: none; } }
+@keyframes rain   { from { opacity: 0; transform: translateY(-900px) rotate(40deg); } to { opacity: 1; transform: none; } }
+@keyframes slidein{ from { opacity: 0; transform: translateX(-500px) rotate(-10deg); } to { opacity: 1; transform: none; } }
+@keyframes peel {
+  0%   { transform: none; }
+  18%  { transform: translate(6px,-20px) rotate(-10deg); }
+  30%  { transform: translate(10px,-24px) rotate(-14deg); }
+  100% { transform: translate(160px, 1000px) rotate(80deg); }
+}
+
+/* letters that bounce in one at a time */
+.letters span { display: inline-block; }
+
+/* hand-drawn line drawing */
+svg.draw [pathLength] { stroke-dasharray: 1; stroke-dashoffset: 1; fill-opacity: 0; }
+
+/* the "boil": doodles wiggle like a hand-drawn cartoon */
+.boil { animation: boil 420ms steps(1) infinite; }
+@keyframes boil { 0% { filter: url(#b0); } 33% { filter: url(#b1); } 66% { filter: url(#b2); } }
+
+/* ---------- layout bits ---------- */
+.row { display: flex; justify-content: space-between; align-items: flex-start; }
+.col { position: relative; width: 360px; display: flex; flex-direction: column; align-items: center; }
+.glass-label { position: absolute; left: 0; top: 200px; width: 360px; text-align: center; font-weight: 700; font-size: 34px; }
+.card { background: var(--sticker); border: 4px solid var(--ink); border-radius: 28px; padding: 36px; display: flex; flex-direction: column; align-items: center; gap: 20px; box-shadow: 6px 8px 0 rgba(23,23,27,.12); text-align: center; }
+.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; }
+.grid4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px; }
+.one { font-family: var(--hand); font-weight: 700; font-size: 84px; line-height: 1; }
+.num { font-family: var(--bagel); font-size: 44px; line-height: 1; color: var(--paper); background: var(--ink); border-radius: 40px; padding: 10px 24px; }
+
+/* cover */
+.cover-photo { position: absolute; left: 820px; top: 0; width: 1100px; height: 1080px; overflow: hidden; }
+.cover-photo img { position: absolute; left: -78px; top: 0; width: 1178px; height: 1767px; }
+
+/* ---------- sticker wipe between sections ---------- */
+#wipe { position: absolute; left: -260px; top: -240px; width: 2440px; height: 1560px; background: var(--sticker); border: 14px solid var(--ink); border-radius: 120px; box-shadow: 18px 24px 0 rgba(23,23,27,.25); display: flex; align-items: center; justify-content: center; transform: translateY(-1900px) rotate(-14deg); pointer-events: none; z-index: 20; }
+#wipe .gud { font-family: var(--bagel); font-size: 420px; color: var(--blue); transform: rotate(-6deg); }
+#wipe.go { animation: wipe 1300ms cubic-bezier(.6,0,.3,1) both; }
+@keyframes wipe {
+  0%   { transform: translateY(-1900px) rotate(-14deg) scale(1.1); }
+  32%  { transform: translateY(0) rotate(-2deg) scale(1); }
+  40%  { transform: translateY(0) rotate(-2deg) scale(.985); }
+  52%  { transform: translateY(0) rotate(-2deg) scale(1); }
+  100% { transform: translate(2700px, 1500px) rotate(34deg); }
+}
+
+/* ---------- controls ---------- */
+#ui { position: fixed; left: 50%; bottom: 18px; transform: translateX(-50%); display: flex; align-items: center; gap: 14px; padding: 10px 16px; background: rgba(23,23,27,.82); border-radius: 999px; color: #EEF2FA; font: 14px var(--sans); transition: opacity .4s; z-index: 50; }
+#ui.hide { opacity: 0; pointer-events: none; }
+#ui button { all: unset; cursor: pointer; width: 34px; height: 34px; display: grid; place-items: center; border-radius: 50%; font-size: 16px; }
+#ui button:hover, #ui button:focus-visible { background: rgba(255,255,255,.14); }
+#dots { display: flex; gap: 6px; }
+#dots i { width: 28px; height: 6px; border-radius: 3px; background: rgba(255,255,255,.22); overflow: hidden; cursor: pointer; display: block; }
+#dots i b { display: block; height: 100%; width: 0; background: #FAF7F0; }
+#dots i.done b { width: 100%; }
+
+@media (prefers-reduced-motion: reduce) {
+  .on [data-a], .boil, #shaker.shake { animation: none !important; opacity: 1; }
+  svg.draw [pathLength] { stroke-dashoffset: 0; fill-opacity: 1; }
+  [data-a="peel"] { display: none; }
+}
+</style>
+</head>
+<body>
+
+<!-- boil filters -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <filter id="b0" x="-5%" y="-5%" width="110%" height="110%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency="0.025" numOctaves="1" seed="1"/><feDisplacementMap in="SourceGraphic" scale="3.5"/></filter>
+  <filter id="b1" x="-5%" y="-5%" width="110%" height="110%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency="0.025" numOctaves="1" seed="7"/><feDisplacementMap in="SourceGraphic" scale="3.5"/></filter>
+  <filter id="b2" x="-5%" y="-5%" width="110%" height="110%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency="0.025" numOctaves="1" seed="13"/><feDisplacementMap in="SourceGraphic" scale="3.5"/></filter>
+</svg>
+
+<div id="stage" aria-live="polite">
+<div id="shaker">
+
+<!-- 1 · cover -->
+<section class="slide white" data-dur="7500" style="justify-content:center;" aria-label="GUD water. It’s all the same water.">
+  <div class="cover-photo"><img data-a="zoomin" data-at="0" src="assets/gud-bottle.jpg" alt="The GUD water bottle: a clear bottle with a metal grate cap, covered in doodle stickers"></div>
+  <div style="position:relative;">
+    <h1 class="letters" style="font-size:380px; line-height:.88;" data-letters="GUD" data-at="350"></h1>
+    <p data-a="rise" data-at="1000" style="font-weight:700; font-size:140px; line-height:1;">water</p>
+    <p class="hand" data-a="write" data-at="1600" style="font-size:80px; margin-top:32px;">it’s all the same water.</p>
+  </div>
+  <i data-d="arrow" data-w="220" data-draw data-at="2400" style="left:760px; top:560px;"></i>
+  <div class="stk" style="left:150px; top:96px; --r:-12deg;"><div class="sk" data-a="slap" data-at="2700"><i data-d="flower" data-w="110"></i></div></div>
+  <div class="stk" style="left:880px; top:150px; --r:14deg;"><div class="sk" data-a="slap" data-at="2950"><i data-d="drop" data-w="100"></i></div></div>
+  <div class="stk" style="left:1150px; top:640px; --r:-9deg;"><div class="sk" data-a="slap" data-at="3300"><b class="w big red-t">SAME</b></div></div>
+  <div class="stk" style="left:1660px; top:360px; --r:12deg;"><div class="sk" data-a="slap" data-at="3600"><i data-d="sparkle" data-w="110"></i></div></div>
+  <div class="stk" style="left:500px; top:860px; --r:6deg;"><div class="sk" data-a="slap" data-at="3850"><i data-d="star" data-w="100"></i></div></div>
+</section>
+
+<!-- 2 · lineup -->
+<section class="slide" data-dur="6500" data-in="push" aria-label="Meet the lineup: good, bad, horrible, fantastic.">
+  <h2 data-a="rise" data-at="100">Meet the lineup.</h2>
+  <div class="row" style="margin-top:120px;">
+    <div class="col" data-a="drop" data-at="400"><i data-d="bottle" data-w="200"></i>
+      <div class="stk" style="left:88px; top:190px; --r:-6deg;"><div class="sk" data-a="slap" data-at="1700"><b class="w blue-t">GOOD</b></div></div></div>
+    <div class="col" data-a="drop" data-at="560"><i data-d="bottle" data-w="200"></i>
+      <div class="stk" style="left:101px; top:190px; --r:5deg;"><div class="sk" data-a="slap" data-at="2200"><b class="w">BAD</b></div></div></div>
+    <div class="col" data-a="drop" data-at="720"><i data-d="bottle" data-w="200"></i>
+      <div class="stk" style="left:29px; top:190px; --r:-3deg;"><div class="sk" data-a="slap" data-at="2700"><b class="w red-t">HORRIBLE</b></div></div></div>
+    <div class="col" data-a="drop" data-at="880"><i data-d="bottle" data-w="200"></i>
+      <div class="stk" style="left:15px; top:190px; --r:4deg;"><div class="sk" data-a="slap" data-at="3200"><b class="w blue-t">FANTASTIC</b></div></div></div>
+  </div>
+</section>
+
+<!-- 3 · tasting notes -->
+<section class="slide pale" data-dur="6500" data-in="push" aria-label="Tasting notes: crisp, flat, pool-ish, alpine.">
+  <h2 data-a="rise" data-at="100">Tasting notes.</h2>
+  <div class="grid2" style="margin-top:72px;">
+    <div class="card" data-a="pop" data-at="350"><div class="stk" style="position:relative; --r:-4deg;"><div class="sk" data-a="slap" data-at="700"><b class="w blue-t">GOOD</b></div></div><p class="one" data-a="write" data-at="1300">“crisp.”</p></div>
+    <div class="card" data-a="pop" data-at="500"><div class="stk" style="position:relative; --r:3deg;"><div class="sk" data-a="slap" data-at="1100"><b class="w">BAD</b></div></div><p class="one" data-a="write" data-at="1900">“flat.”</p></div>
+    <div class="card" data-a="pop" data-at="650"><div class="stk" style="position:relative; --r:-2deg;"><div class="sk" data-a="slap" data-at="1500"><b class="w red-t">HORRIBLE</b></div></div><p class="one" data-a="write" data-at="2500">“pool-ish.”</p></div>
+    <div class="card" data-a="pop" data-at="800"><div class="stk" style="position:relative; --r:4deg;"><div class="sk" data-a="slap" data-at="1900"><b class="w blue-t">FANTASTIC</b></div></div><p class="one" data-a="write" data-at="3100">“alpine.”</p></div>
+  </div>
+</section>
+
+<!-- 4 · plot twist -->
+<section class="slide blue center" data-dur="6000" data-in="wipe" aria-label="Plot twist: same water.">
+  <p class="hand light" data-a="write" data-at="200" style="font-size:96px;">plot twist:</p>
+  <h1 class="light" data-a="slam" data-at="900" style="font-size:230px; margin-top:8px;">Same<br>water.</h1>
+  <div class="stk" style="left:150px; top:120px; --r:-10deg;"><div class="sk" data-a="slap" data-at="1700"><b class="w">SAME</b></div></div>
+  <div class="stk" style="left:1480px; top:140px; --r:8deg;"><div class="sk" data-a="slap" data-at="1950"><b class="w red-t">SAME</b></div></div>
+  <div class="stk" style="left:200px; top:860px; --r:6deg;"><div class="sk" data-a="slap" data-at="2200"><b class="w blue-t">SAME</b></div></div>
+  <div class="stk" style="left:1460px; top:860px; --r:-7deg;"><div class="sk" data-a="slap" data-at="2450"><b class="w">SAME</b></div></div>
+  <div class="stk" style="left:110px; top:460px; --r:-14deg;"><div class="sk" data-a="slap" data-at="2700"><i data-d="star" data-w="110"></i></div></div>
+  <div class="stk" style="left:1660px; top:470px; --r:10deg;"><div class="sk" data-a="slap" data-at="2900"><i data-d="eye" data-w="110"></i></div></div>
+  <div class="stk" style="left:780px; top:40px; --r:12deg;"><div class="sk" data-a="slap" data-at="3100"><i data-d="drop" data-w="90"></i></div></div>
+  <div class="stk" style="left:880px; top:900px; --r:-8deg;"><div class="sk" data-a="slap" data-at="3300"><i data-d="sparkle" data-w="90"></i></div></div>
+</section>
+
+<!-- 5 · peel it off -->
+<section class="slide" data-dur="6500" data-in="wipe" aria-label="Peel it off: every bottle just says water.">
+  <h2 data-a="rise" data-at="100">Peel it off.</h2>
+  <div class="row" style="margin-top:96px;">
+    <div class="col"><i data-d="bottle" data-w="200"></i><p class="glass-label">water</p>
+      <div class="stk" style="left:88px; top:185px;"><div class="sk" data-a="peel" data-at="1000"><b class="w blue-t">GOOD</b></div></div></div>
+    <div class="col"><i data-d="bottle" data-w="200"></i><p class="glass-label">water</p>
+      <div class="stk" style="left:101px; top:185px;"><div class="sk" data-a="peel" data-at="1400"><b class="w">BAD</b></div></div></div>
+    <div class="col"><i data-d="bottle" data-w="200"></i><p class="glass-label">water</p>
+      <div class="stk" style="left:29px; top:185px;"><div class="sk" data-a="peel" data-at="1800"><b class="w red-t">HORRIBLE</b></div></div></div>
+    <div class="col"><i data-d="bottle" data-w="200"></i><p class="glass-label">water</p>
+      <div class="stk" style="left:15px; top:185px;"><div class="sk" data-a="peel" data-at="2200"><b class="w blue-t">FANTASTIC</b></div></div></div>
+  </div>
+</section>
+
+<!-- 6 · your eyes drink first -->
+<section class="slide" data-dur="6500" data-in="push" aria-label="Your eyes drink first.">
+  <h2 data-a="rise" data-at="100">Your eyes drink first.</h2>
+  <div class="grid4" style="margin-top:110px;">
+    <div class="card" data-a="pop" data-at="400"><i data-d="tag" data-w="140" data-draw data-at="700"></i><h3 data-a="rise" data-at="1300">$$$ = pure</h3></div>
+    <div class="card" data-a="pop" data-at="650"><i data-d="bottle" data-w="65" data-draw data-at="950"></i><h3 data-a="rise" data-at="1700">heavy = fancy</h3></div>
+    <div class="card" data-a="pop" data-at="900"><i data-d="mountain" data-w="140" data-draw data-at="1200"></i><h3 data-a="rise" data-at="2100">mountain = spring</h3></div>
+    <div class="card" data-a="pop" data-at="1150"><i data-d="swatch" data-w="140" data-draw data-at="1450"></i><h3 data-a="rise" data-at="2500">blue = clean</h3></div>
+  </div>
+</section>
+
+<!-- 7 · the label test -->
+<section class="slide pale" data-dur="7000" data-in="push" aria-label="The label test: pour, slap, sip, peel.">
+  <h2 data-a="rise" data-at="100">The label test.</h2>
+  <div class="row" style="margin-top:120px; align-items:center;">
+    <div class="card" style="width:340px;" data-a="pop" data-at="400"><p class="num">1</p><i data-d="cup" data-w="120" data-draw data-at="700"></i><h3>Pour</h3></div>
+    <i data-d="arrow" data-w="80" data-draw data-at="1300"></i>
+    <div class="card" style="width:340px;" data-a="pop" data-at="1500"><p class="num">2</p><i data-d="label" data-w="120" data-draw data-at="1800"></i><h3>Slap</h3></div>
+    <i data-d="arrow" data-w="80" data-draw data-at="2400"></i>
+    <div class="card" style="width:340px;" data-a="pop" data-at="2600"><p class="num">3</p><i data-d="star" data-w="120" data-draw data-at="2900"></i><h3>Sip</h3></div>
+    <i data-d="arrow" data-w="80" data-draw data-at="3500"></i>
+    <div class="card" style="width:340px;" data-a="pop" data-at="3700"><p class="num">4</p><i data-d="peel" data-w="120" data-draw data-at="4000"></i><h3>Peel</h3></div>
+  </div>
+</section>
+
+<!-- 8 · verdicts -->
+<section class="slide dark" data-dur="6500" data-in="wipe" aria-label="Good. Bad. Horrible. Fantastic. You decide.">
+  <div class="stk" style="left:180px; top:150px; --r:-8deg;"><div class="sk" data-a="slap" data-at="400"><b class="w big blue-t">GOOD.</b></div></div>
+  <div class="stk" style="left:1180px; top:140px; --r:7deg;"><div class="sk" data-a="slap" data-at="1000"><b class="w big">BAD.</b></div></div>
+  <div class="stk" style="left:190px; top:480px; --r:4deg;"><div class="sk" data-a="slap" data-at="1600"><b class="w big red-t">HORRIBLE.</b></div></div>
+  <div class="stk" style="left:960px; top:470px; --r:-5deg;"><div class="sk" data-a="slap" data-at="2200"><b class="w big blue-t">FANTASTIC.</b></div></div>
+  <p class="hand light" data-a="write" data-at="3000" style="position:absolute; left:128px; top:790px; width:1664px; text-align:center; font-size:110px;">you decide.</p>
+</section>
+
+<!-- 9 · the bottle -->
+<section class="slide" data-dur="7500" data-in="wipe" aria-label="Clear bottle. Your sticker.">
+  <div style="display:flex; align-items:center; gap:96px;">
+    <div style="position:relative; width:540px; height:810px; flex:none;" data-a="slidein" data-at="100">
+      <img src="assets/gud-bottle.jpg" alt="The GUD water bottle" style="width:540px; height:810px; object-fit:contain;">
+      <div class="stk" style="left:150px; top:420px; --r:-10deg;"><div class="sk" data-a="slap" data-at="1600"><b class="w big blue-t">GOOD</b></div></div>
+      <div class="stk" style="left:170px; top:410px; --r:6deg;"><div class="sk" data-a="slap" data-at="2300"><b class="w big">BAD</b></div></div>
+      <div class="stk" style="left:30px; top:430px; --r:-4deg;"><div class="sk" data-a="slap" data-at="3000"><b class="w big red-t">HORRIBLE</b></div></div>
+      <div class="stk" style="left:10px; top:400px; --r:7deg;"><div class="sk" data-a="slap" data-at="3700"><b class="w big blue-t">FANTASTIC</b></div></div>
+    </div>
+    <div>
+      <h2 data-a="rise" data-at="500" style="font-size:96px;">Clear bottle.<br>Your sticker.</h2>
+      <p class="hand" data-a="write" data-at="4500" style="font-size:72px; margin-top:48px;">same water, every time.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 10 · close -->
+<section class="slide blue center" data-dur="0" data-in="push" aria-label="Taste is a label. GUD water.">
+  <h1 class="light" data-a="slam" data-at="300" style="font-size:210px;">Taste is<br>a label.</h1>
+  <p class="hand light" data-a="write" data-at="1200" style="font-size:80px; margin-top:40px;">GUD water.</p>
+  <div class="stk" style="left:140px; top:140px; --r:-10deg;"><div class="sk" data-a="rain" data-at="1800"><b class="w big">GUD</b></div></div>
+  <div class="stk" style="left:1620px; top:130px; --r:12deg;"><div class="sk" data-a="rain" data-at="2000"><i data-d="flower" data-w="120"></i></div></div>
+  <div class="stk" style="left:880px; top:40px; --r:-4deg;"><div class="sk" data-a="rain" data-at="2200"><i data-d="cloud" data-w="120"></i></div></div>
+  <div class="stk" style="left:160px; top:800px; --r:8deg;"><div class="sk" data-a="rain" data-at="2400"><i data-d="heart" data-w="110"></i></div></div>
+  <div class="stk" style="left:1640px; top:800px; --r:-9deg;"><div class="sk" data-a="rain" data-at="2600"><i data-d="drop" data-w="110"></i></div></div>
+</section>
+
+</div>
+<div id="wipe" aria-hidden="true"><span class="gud">GUD</span></div>
+</div>
+
+<div id="ui">
+  <button id="prev" aria-label="Previous slide">◀</button>
+  <button id="play" aria-label="Pause">❚❚</button>
+  <button id="next" aria-label="Next slide">▶</button>
+  <div id="dots"></div>
+</div>
+
+<script>
+(() => {
+  const INK = '#17171B', BLUE = '#2C6BE0', RED = '#D24E36', WATER = '#DCE7F6', STICKER = '#FFFDF8';
+  const s = (w = 5) => `stroke="${INK}" stroke-width="${w}" stroke-linejoin="round" stroke-linecap="round"`;
+  const D = {
+    drop: `<path d="M50 8 C36 32 22 48 22 64 C22 80 35 92 50 92 C65 92 78 80 78 64 C78 48 64 32 50 8 Z" fill="${WATER}" ${s()}/><path d="M36 64 C36 72 41 78 48 80" fill="none" ${s(4)}/>`,
+    flower: `<g fill="none" stroke="${BLUE}" stroke-width="5"><circle cx="50" cy="26" r="16"/><circle cx="73" cy="43" r="16"/><circle cx="64" cy="70" r="16"/><circle cx="36" cy="70" r="16"/><circle cx="27" cy="43" r="16"/></g><circle cx="50" cy="50" r="10" fill="${STICKER}" stroke="${BLUE}" stroke-width="5"/>`,
+    star: `<path d="M50 8 L61 38 L93 39 L68 58 L77 90 L50 71 L23 90 L32 58 L7 39 L39 38 Z" fill="${STICKER}" ${s()}/>`,
+    sparkle: `<path d="M50 6 Q55 45 94 50 Q55 55 50 94 Q45 55 6 50 Q45 45 50 6 Z" fill="${RED}" ${s(4)}/>`,
+    eye: `<path d="M6 50 Q50 8 94 50 Q50 92 6 50 Z" fill="${STICKER}" ${s()}/><circle cx="50" cy="50" r="15" fill="${INK}"/><circle cx="56" cy="44" r="4" fill="${STICKER}"/>`,
+    cloud: `<path d="M22 76 C8 76 6 56 20 52 C18 36 36 28 46 38 C52 20 78 22 80 42 C96 42 98 70 80 76 Z" fill="none" ${s()}/>`,
+    heart: `<path d="M50 86 C14 62 8 36 26 24 C38 16 48 24 50 34 C52 24 62 16 74 24 C92 36 86 62 50 86 Z" fill="${RED}" ${s()}/>`,
+    arrow: `<path d="M6 72 C22 74 26 50 40 52 C54 54 48 76 36 68 C26 60 54 34 90 28" fill="none" stroke="${RED}" stroke-width="5" stroke-linecap="round"/><path d="M76 20 L90 28 L80 40" fill="none" stroke="${RED}" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>`,
+    tag: `<path d="M14 52 L52 14 L86 14 L86 48 L48 86 Z" fill="${STICKER}" ${s()}/><circle cx="72" cy="28" r="6" fill="none" ${s(4)}/><path d="M38 52 L58 52 M44 62 L56 62" stroke="${RED}" stroke-width="5" stroke-linecap="round"/>`,
+    mountain: `<path d="M6 84 L36 30 L52 56 L64 42 L94 84 Z" fill="${WATER}" ${s()}/><path d="M27 46 L36 30 L45 46 L40 42 L36 47 L31 42 Z" fill="${STICKER}" ${s(4)}/><circle cx="78" cy="22" r="9" fill="none" stroke="${RED}" stroke-width="5"/>`,
+    swatch: `<circle cx="36" cy="38" r="22" fill="${BLUE}" ${s()}/><circle cx="64" cy="38" r="22" fill="${RED}" ${s()}/><circle cx="50" cy="64" r="22" fill="${STICKER}" ${s()}/>`,
+    cup: `<path d="M27 42 L73 42 L68 88 L32 88 Z" fill="${WATER}"/><path d="M24 22 L76 22 L68 88 L32 88 Z" fill="none" ${s()}/><path d="M27 42 L73 42" fill="none" ${s(4)}/>`,
+    label: `<rect x="12" y="26" width="76" height="48" rx="12" fill="${STICKER}" ${s()}/><path d="M26 44 L62 44 M26 56 L50 56" stroke="${BLUE}" stroke-width="5" stroke-linecap="round"/>`,
+    peel: `<path d="M12 30 Q12 22 20 22 L80 22 Q88 22 88 30 L88 54 L66 78 L20 78 Q12 78 12 70 Z" fill="${STICKER}" ${s()}/><path d="M88 54 L70 56 Q66 58 66 62 L66 78 Z" fill="${WATER}" ${s()}/>`,
+    bottle: `<path d="M20 78 Q60 70 100 78 L100 234 Q100 248 86 248 L34 248 Q20 248 20 234 Z" fill="${WATER}"/><rect x="20" y="36" width="80" height="212" rx="14" fill="none" ${s()}/><path d="M20 78 Q60 70 100 78" fill="none" ${s(4)}/><rect x="14" y="10" width="92" height="28" rx="8" fill="${STICKER}" ${s()}/><path d="M32 18 L32 30 M46 18 L46 30 M60 18 L60 30 M74 18 L74 30 M88 18 L88 30" ${s(3)}/><path d="M33 100 L33 140" stroke="${STICKER}" stroke-width="6" stroke-linecap="round"/><circle cx="74" cy="206" r="4" fill="none" ${s(2.5)}/><circle cx="62" cy="224" r="3" fill="none" ${s(2.5)}/>`
+  };
+
+  // turn <i data-d> placeholders into doodle SVGs
+  document.querySelectorAll('i[data-d]').forEach(el => {
+    const name = el.dataset.d, w = +el.dataset.w || 100;
+    const tall = name === 'bottle';
+    const h = tall ? Math.round(w * 260 / 120) : w;
+    const vb = tall ? '0 0 120 260' : '0 0 100 100';
+    const svg = new DOMParser().parseFromString(
+      `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="${vb}" aria-hidden="true"><g class="boil">${D[name]}</g></svg>`,
+      'image/svg+xml').documentElement;
+    const node = document.importNode(svg, true);
+    if (el.hasAttribute('data-draw')) {
+      node.classList.add('draw');
+      node.querySelectorAll('path,circle,rect').forEach(p => p.setAttribute('pathLength', '1'));
+    }
+    if (el.dataset.at) node.style.setProperty('--at', el.dataset.at + 'ms');
+    if (el.getAttribute('style')) { node.setAttribute('style', (node.getAttribute('style') || '') + ';' + el.getAttribute('style') + ';position:absolute'); }
+    if (el.parentElement.classList.contains('row')) node.style.position = 'static';
+    el.replaceWith(node);
+  });
+
+  // letters that bounce in one by one
+  document.querySelectorAll('[data-letters]').forEach(el => {
+    const at = +el.dataset.at || 0;
+    [...el.dataset.letters].forEach((ch, i) => {
+      const sp = document.createElement('span');
+      sp.textContent = ch;
+      sp.dataset.a = 'drop';
+      sp.dataset.at = at + i * 160;
+      el.appendChild(sp);
+    });
+    el.setAttribute('aria-label', el.dataset.letters);
+  });
+
+  // timing from data-at
+  document.querySelectorAll('[data-a][data-at]').forEach(el => { el.style.animationDelay = el.dataset.at + 'ms'; });
+
+  const stage = document.getElementById('stage');
+  const shaker = document.getElementById('shaker');
+  const wipe = document.getElementById('wipe');
+  const slides = [...document.querySelectorAll('.slide')];
+  const dotsEl = document.getElementById('dots');
+  const playBtn = document.getElementById('play');
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  const dots = slides.map((_, i) => {
+    const d = document.createElement('i'); d.appendChild(document.createElement('b'));
+    d.title = `Slide ${i + 1}`;
+    d.addEventListener('click', e => { e.stopPropagation(); go(i); });
+    dotsEl.appendChild(d); return d;
+  });
+
+  let cur = -1, playing = true, timers = [], advanceT = null, startedAt = 0, raf = 0, busy = false;
+
+  function fit() {
+    const k = Math.min(innerWidth / 1920, innerHeight / 1080);
+    stage.style.transform = `translate(-50%,-50%) scale(${k})`;
+  }
+  addEventListener('resize', fit); fit();
+
+  function shake() {
+    if (reduce) return;
+    shaker.classList.remove('shake'); void shaker.offsetWidth; shaker.classList.add('shake');
+  }
+
+  function clearTimers() { timers.forEach(clearTimeout); timers = []; clearTimeout(advanceT); cancelAnimationFrame(raf); }
+
+  function arm(slide) {
+    // restart this slide's animations
+    slide.classList.remove('on'); void slide.offsetWidth; slide.classList.add('on');
+    // hand-drawn doodles draw themselves on
+    if (!reduce) slide.querySelectorAll('svg.draw').forEach(svg => {
+      const at = parseFloat(svg.style.getPropertyValue('--at')) || 0;
+      svg.querySelectorAll('[pathLength]').forEach((p, i) => {
+        p.getAnimations().forEach(a => a.cancel());
+        p.animate([
+          { strokeDashoffset: '1px', fillOpacity: 0 },
+          { fillOpacity: 0, offset: 0.7 },
+          { strokeDashoffset: '0px', fillOpacity: 1 }
+        ], { duration: 900, delay: at + i * 120, easing: 'cubic-bezier(.5,0,.3,1)', fill: 'both' });
+      });
+    });
+    // screen shake on every sticker slap, slam and letter landing
+    slide.querySelectorAll('[data-a="slap"],[data-a="slam"]').forEach(el => {
+      const at = +el.dataset.at || 0;
+      timers.push(setTimeout(shake, at + (el.dataset.a === 'slam' ? 390 : 260)));
+    });
+  }
+
+  function progress() {
+    dots.forEach((d, i) => { d.classList.toggle('done', i < cur); d.firstChild.style.width = i < cur ? '100%' : '0'; });
+    const dur = +slides[cur].dataset.dur;
+    if (!dur) { dots[cur].firstChild.style.width = '100%'; return; }
+    const tick = () => {
+      const p = Math.min(1, (performance.now() - startedAt) / dur);
+      dots[cur].firstChild.style.width = (p * 100) + '%';
+      if (p < 1 && playing) raf = requestAnimationFrame(tick);
+    };
+    tick();
+  }
+
+  function schedule() {
+    clearTimeout(advanceT);
+    const dur = +slides[cur].dataset.dur;
+    startedAt = performance.now();
+    progress();
+    if (playing && dur && cur < slides.length - 1) advanceT = setTimeout(() => go(cur + 1), dur);
+    if (cur === slides.length - 1) setPlaying(false, true);
+  }
+
+  function show(n) {
+    slides.forEach((sl, i) => { sl.classList.toggle('active', i === n); if (i !== n) sl.classList.remove('on'); sl.style.transform = ''; sl.style.transition = ''; });
+    cur = n; arm(slides[n]); schedule();
+  }
+
+  function go(n) {
+    n = Math.max(0, Math.min(slides.length - 1, n));
+    if (busy || n === cur) return;
+    clearTimers();
+    const kind = reduce || cur < 0 ? 'cut' : (slides[n].dataset.in || 'push');
+    const back = n < cur;
+    if (kind === 'wipe') {
+      busy = true;
+      wipe.classList.remove('go'); void wipe.offsetWidth; wipe.classList.add('go');
+      timers.push(setTimeout(shake, 420));
+      timers.push(setTimeout(() => show(n), 560));
+      timers.push(setTimeout(() => { busy = false; }, 1300));
+    } else if (kind === 'push') {
+      busy = true;
+      const out = slides[cur], inn = slides[n];
+      inn.style.transition = 'none'; inn.style.transform = `translateX(${back ? -100 : 100}%)`;
+      inn.classList.add('active'); void inn.offsetWidth;
+      const ease = 'transform 700ms cubic-bezier(.7,0,.2,1)';
+      inn.style.transition = ease; out.style.transition = ease;
+      inn.style.transform = 'translateX(0)'; out.style.transform = `translateX(${back ? 100 : -100}%) rotate(${back ? 3 : -3}deg)`;
+      cur = n; arm(inn); schedule();
+      timers.push(setTimeout(() => {
+        out.classList.remove('active', 'on');
+        [out, inn].forEach(sl => { sl.style.transition = ''; sl.style.transform = ''; });
+        busy = false;
+      }, 720));
+    } else {
+      show(n);
+    }
+  }
+
+  function setPlaying(p, ended) {
+    playing = p;
+    playBtn.textContent = p ? '❚❚' : (ended ? '↺' : '▶');
+    playBtn.setAttribute('aria-label', p ? 'Pause' : (ended ? 'Replay' : 'Play'));
+  }
+  function toggle() {
+    if (cur === slides.length - 1 && !playing) { setPlaying(true); go(0); return; }
+    setPlaying(!playing);
+    if (playing) schedule(); else { clearTimeout(advanceT); cancelAnimationFrame(raf); }
+  }
+
+  document.getElementById('prev').addEventListener('click', e => { e.stopPropagation(); go(cur - 1); });
+  document.getElementById('next').addEventListener('click', e => { e.stopPropagation(); go(cur + 1); });
+  playBtn.addEventListener('click', e => { e.stopPropagation(); toggle(); });
+  stage.addEventListener('click', () => go(cur + 1));
+  addEventListener('keydown', e => {
+    if (e.key === 'ArrowRight' || e.key === 'PageDown') go(cur + 1);
+    else if (e.key === 'ArrowLeft' || e.key === 'PageUp') go(cur - 1);
+    else if (e.key === ' ' || e.key === 'k') { e.preventDefault(); toggle(); }
+    else if (e.key === 'Home') go(0);
+    else if (e.key === 'End') go(slides.length - 1);
+    else if (e.key === 'f') document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen?.();
+  });
+
+  // hide controls when the mouse rests
+  const ui = document.getElementById('ui'); let idle;
+  const wake = () => { ui.classList.remove('hide'); clearTimeout(idle); idle = setTimeout(() => ui.classList.add('hide'), 2200); };
+  addEventListener('mousemove', wake); wake();
+
+  (document.fonts ? document.fonts.ready : Promise.resolve()).then(() => go(0));
+})();
+</script>
+</body>
+</html>
