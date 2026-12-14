@@ -107,11 +107,6 @@ outro=(f'<div class="stk" style="left:1500px;top:560px;--r:7deg;transform:transl
   + f'<div class="abs bub" data-a="slap" data-t="{T+5650}" data-shake="1"><i></i>{p["says"]}</div>')
 out.append(f'<div id="b2" class="layer" data-a="out" data-t="{T+6800}"><div class="sin" style="background:#fff;transform:none" data-a="show" data-t="{T}">\n'+zoom+intro+outro+'\n</div></div>')
 # print
-Pt=31300
-out.append(scene('s5',Pt,Pt+3000,
-  f'<div class="mag" data-a="drop" data-t="{Pt+200}"><img src="printad.jpg" alt="GUD water print ad: LET YOUR TASTE DECIDE. over torn black-and-white paper, a bottle capped with an L.A. SEWER grate, labeled purified reclaimed water" style="width:100%;height:100%;object-fit:cover;display:block"></div>'
-  f'<div class="stk" style="left:1290px;top:640px;--r:-4deg"><div data-a="slap" data-t="{Pt+1500}" data-shake="2"><div class="place"><p><b>WHERE</b>LA Magazine (June issue) + Metro stations &amp; bus shelters</p><p><b>WHEN</b>June 2027, ahead of LADWP’s recycling plant</p></div></div></div>'))
-# social
 S=34300
 side=[('b',400,250,-13,S+1600),('a',545,205,-7,S+1700),('d',1235,250,13,S+2400),('c',1085,205,7,S+2500)]
 out.append(scene('s6',S,S+3700,
@@ -123,7 +118,13 @@ out.append(scene('s6',S,S+3700,
 G=38000
 wall=[('s/18.png',140,210),('s/98.png',330,190),('s/38.png',520,215),('s/24.png',700,195),('s/94.png',230,330),('s/57.png',430,335),('s/81.png',620,330),('s/104.png',800,320)]
 cup='<svg width="120" height="150" viewBox="0 0 100 125" aria-hidden="true"><path d="M20 30 L80 30 L72 118 L28 118 Z" fill="#EAF2FB" stroke="#17171B" stroke-width="5" stroke-linejoin="round"/><path d="M23 52 L77 52" stroke="#17171B" stroke-width="4"/></svg>'
-gb=(f'<div class="stk" style="left:110px;top:120px;--r:-4deg"><div class="photo2" data-a="slap" data-t="{G+150}" data-shake="2"><img src="g1.jpg" alt="Guerrilla: an Arts District manhole cover sticker-bombed with GUD water stickers, MISUNDERSTOOD. STILL GUD." width="790" height="798"></div></div>'  f'<div class="stk" style="left:300px;top:40px;--r:-6deg;z-index:3"><div class="pill r" data-a="slap" data-t="{G+700}" data-shake="1" style="font-size:52px">sticker-bomb LA’s manholes</div></div>'  f'<div class="stk" style="left:1000px;top:150px;--r:4deg"><div class="photo2" data-a="slap" data-t="{G+1850}" data-shake="2"><img src="g2.jpg" alt="Guerrilla: an Echo Park edition manhole with GUD stickers and a bottle left beside it" width="800" height="797"></div></div>'  f'<div class="stk" style="left:1060px;top:20px;--r:3deg;z-index:3"><div data-a="slap" data-t="{G+2050}" data-shake="1"><div class="place"><p><b>WHERE</b>manholes in Arts District, Echo Park, Boyle Heights, Koreatown</p><p><b>WHEN</b>weekends, summer 2027</p></div></div></div>'  f'<div class="stk" style="left:700px;top:820px;--r:-3deg;z-index:3"><div class="pill" data-a="slap" data-t="{G+2650}" data-shake="2" style="font-size:72px">WHICH ONE GETS YOU?</div></div>')
+gb=(f'<div class="stk" style="left:70px;top:170px;--r:-3deg"><div class="photo2" data-a="slap" data-t="{G+100}" data-shake="2"><img src="printad.jpg" alt="Print ad: LET YOUR TASTE DECIDE. A GUD bottle capped with a manhole cover, labeled purified reclaimed water" width="470" height="627"></div></div>'
+  f'<div class="stk" style="left:30px;top:770px;--r:-2deg;z-index:3"><div data-a="slap" data-t="{G+500}" data-shake="1"><div class="place"><p><b>WHERE</b>LA Magazine (June issue) + Metro stations</p><p><b>WHEN</b>June 2027</p></div></div></div>'
+  f'<div class="stk" style="left:600px;top:200px;--r:3deg"><div class="photo2" data-a="slap" data-t="{G+1000}" data-shake="2"><img src="g1.jpg" alt="Guerrilla: an Arts District manhole cover sticker-bombed with GUD stickers" width="590" height="596"></div></div>'
+  f'<div class="stk" style="left:640px;top:90px;--r:-4deg;z-index:3"><div class="pill r" data-a="slap" data-t="{G+1300}" data-shake="1" style="font-size:48px">sticker-bomb LA’s manholes</div></div>'
+  f'<div class="stk" style="left:1250px;top:180px;--r:-3deg"><div class="photo2" data-a="slap" data-t="{G+1850}" data-shake="2"><img src="g2.jpg" alt="Guerrilla: an Echo Park edition manhole with a GUD bottle beside it" width="590" height="589"></div></div>'
+  f'<div class="stk" style="left:1290px;top:28px;--r:2deg;z-index:3"><div data-a="slap" data-t="{G+2050}" data-shake="1"><div class="place"><p><b>WHERE</b>manholes in Arts District, Echo Park, Boyle Heights, Koreatown</p><p><b>WHEN</b>weekends, summer 2027</p></div></div></div>'
+  f'<div class="stk" style="left:960px;top:850px;--r:-3deg;transform:translateX(-50%) rotate(var(--r));z-index:4"><div class="pill" data-a="slap" data-t="{G+2650}" data-shake="2" style="font-size:54px">WHICH ONE GETS YOU?</div></div>')
 out.append(scene('s7',G,G+3200,gb))
 # reveal
 R=41200

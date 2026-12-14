@@ -48,42 +48,42 @@ Income figures are placeholders.
 
 ## Script: 30 slides, exactly 60 seconds
 
-The pitch advances on its own, and each slide is sized to its line at a relaxed pace.
+The pitch advances on its own. Each line has room for a relaxed pace (about 2.4 words a second) plus a pause, and several moments play silently.
 
-**As one story:** Read the lines straight down and it's one story: How's your day going? Daniel's day? Horrible. He just needs water. He grabs HORRIBLE, and it tells him: still GUD. Then Maya walks in. Her day? Fantastic. She grabs FANTASTIC. Different moods, same water. They keep the sticker. Most water sells you a label, but peel the label off, and 63% liked tap or couldn't tell. The label changes the taste. So our labels show what people misjudge. Look again: BAD becomes GUD. You'll see us in LA Magazine and on Metro this June. Then we sticker-bomb LA's manholes, a new edition in every neighborhood. Which one gets you? Why manholes? Because GUD is LA's recycled water. GUD things come from unexpected places. See the good in it all.
+**As one story:** How's your day going? Daniel's day? Horrible. He grabs HORRIBLE. It tells him: still GUD. Then Maya walks in. Her day? Fantastic. Different moods, same water, and they keep the sticker. Most water sells a label. Peel it off, and 63% liked tap or couldn't tell. The label changes the taste. Our labels? Things people misjudge. Look again: BAD becomes GUD. In LA Magazine, on Metro, and on LA's manholes. Which one gets you? Why manholes? Because GUD is LA's recycled water. GUD things come from unexpected places. See the good in it all.
 
 | # | Starts | Secs | On screen | Say |
 |---|---|---|---|---|
-| 1 | 0:00.0 | 1.7 | Sticker: how’s your day going? | How’s your day going? |
-| 2 | 0:01.7 | 0.9 | 20 answers + doodles pile on | *(pause)* |
-| 3 | 0:02.6 | 1.7 | Daniel in a rainy street: soaked · missed the bus · class ran late | Daniel’s day? Horrible. |
-| 4 | 0:04.3 | 1.8 | The aisle draws in; labels blurred | He just needs water. |
-| 5 | 0:06.1 | 1.7 | Zoom in: HORRIBLE comes into focus | He grabs HORRIBLE. |
-| 6 | 0:07.8 | 2.55 | STILL GUD. + Daniel: finally, a water that gets my day. | And it tells him: still GUD. |
-| 7 | 0:10.3 | 1.8 | Zoom out; Maya walks in: best. day. ever. | Then Maya walks in. |
-| 8 | 0:12.2 | 1.4 | Her reasons: aced her crit · sun’s out · got the internship! | Her day? Fantastic. |
-| 9 | 0:13.6 | 1.4 | Zoom in: FANTASTIC | She grabs FANTASTIC. |
-| 10 | 0:14.9 | 1.8 | ALWAYS GUD. + Maya: okay, it matches my mood! | Different moods. Same water. |
-| 11 | 0:16.8 | 1.7 | Stickers peel onto Daniel’s thermos and Maya’s laptop: carry the GUD. | They keep the sticker. |
-| 12 | 0:18.4 | 2.55 | Brand bottles plaster the screen | Most water sells you a label. |
-| 13 | 0:21.0 | 0.8 | Screen fully covered | *(pause)* |
-| 14 | 0:21.8 | 2.15 | Giant GUD sticker slaps on | But peel the label off, |
-| 15 | 0:23.9 | 3.7 | Peel: 63% stat (DC Water) | and 63% liked tap or couldn’t tell. |
-| 16 | 0:27.6 | 2.15 | Bottles fall away; the stat stays | The label changes the taste. |
-| 17 | 0:29.8 | 2.95 | Four characters stick on | So our labels show what people misjudge. |
-| 18 | 0:32.8 | 2.15 | Logo: BAD in red → GUD in blue | Look again: BAD becomes GUD. |
-| 19 | 0:34.9 | 2.95 | Print ad: LET YOUR TASTE DECIDE. | You’ll see us in LA Magazine |
-| 20 | 0:37.9 | 2.15 | WHERE / WHEN: LA Magazine + Metro, June 2027 | and on Metro this June. |
-| 21 | 0:40.0 | 1.2 | TikTok plays | *(pause)* |
-| 22 | 0:41.2 | 1.2 | Silent clips fan in | *(pause)* |
-| 23 | 0:42.4 | 1.2 | WHERE / WHEN: TikTok + Reels, June 2027 | *(pause)* |
-| 24 | 0:43.6 | 2.55 | Guerrilla photo: Arts District manhole | Then we sticker-bomb LA’s manholes. |
-| 25 | 0:46.1 | 2.55 | Echo Park photo + WHERE / WHEN: 4 neighborhoods, summer 2027 | A new edition in every neighborhood. |
-| 26 | 0:48.7 | 1.7 | WHICH ONE GETS YOU? | Which one gets you? |
-| 27 | 0:50.4 | 1.5 | Four LA streets with the manhole lids | Why manholes? |
-| 28 | 0:51.9 | 2.95 | Lids flip down into the bottles | Because GUD is LA’s recycled water. |
-| 29 | 0:54.9 | 2.55 | Blue: it’s LA’s recycled water. GUD things come from unexpected places. | GUD things come from unexpected places. |
-| 30 | 0:57.4 | 2.6 | see the good in it all + HORRIBLE · BAD · FANTASTIC + logo | See the good in it all. |
+| 1 | 0:00.0 | 2.1 | Sticker: how’s your day going? | How’s your day going? |
+| 2 | 0:02.0 | 1.0 | Answers + doodles pile on | *(pause)* |
+| 3 | 0:03.0 | 1.6 | Daniel in a rainy street | Daniel’s day? Horrible. |
+| 4 | 0:04.7 | 1.6 | The aisle draws in; labels blurred | *(pause)* |
+| 5 | 0:06.3 | 1.6 | Zoom in: HORRIBLE | He grabs HORRIBLE. |
+| 6 | 0:07.9 | 2.5 | STILL GUD. + Daniel’s bubble | It tells him: still GUD. |
+| 7 | 0:10.4 | 2.1 | Zoom out; Maya walks in | Then Maya walks in. |
+| 8 | 0:12.4 | 1.6 | Her reasons pop in | Her day? Fantastic. |
+| 9 | 0:14.1 | 1.4 | Zoom in: FANTASTIC | *(pause)* |
+| 10 | 0:15.4 | 2.1 | ALWAYS GUD. + Maya’s bubble | Different moods. Same water. |
+| 11 | 0:17.5 | 2.5 | Stickers peel onto thermos and laptop: carry the GUD. | And they keep the sticker. |
+| 12 | 0:20.0 | 2.5 | Brand bottles plaster the screen | Most water sells a label. |
+| 13 | 0:22.4 | 0.9 | Screen covered | *(pause)* |
+| 14 | 0:23.3 | 1.6 | Giant GUD sticker slaps on | Peel it off, |
+| 15 | 0:24.9 | 4.1 | Peel: 63% stat | and 63% liked tap or couldn’t tell. |
+| 16 | 0:29.1 | 2.5 | Bottles fall away; stat stays | The label changes the taste. |
+| 17 | 0:31.5 | 2.5 | Four characters stick on | Our labels? Things people misjudge. |
+| 18 | 0:34.0 | 2.5 | Logo: BAD → GUD | Look again: BAD becomes GUD. |
+| 19 | 0:36.5 | 1.2 | TikTok plays | *(pause)* |
+| 20 | 0:37.6 | 1.2 | Silent clips fan in | *(pause)* |
+| 21 | 0:38.8 | 1.2 | Social WHERE / WHEN card | *(pause)* |
+| 22 | 0:40.0 | 2.1 | Print ad slaps on | In LA Magazine, |
+| 23 | 0:42.1 | 1.4 | Print WHERE / WHEN card | on Metro, |
+| 24 | 0:43.5 | 2.5 | Manhole photo 1 + sticker-bomb LA’s manholes | and on LA’s manholes. |
+| 25 | 0:45.9 | 1.4 | Manhole photo 2 + guerrilla WHERE / WHEN card | *(pause)* |
+| 26 | 0:47.3 | 2.1 | WHICH ONE GETS YOU? | Which one gets you? |
+| 27 | 0:49.4 | 1.5 | Four LA streets with the manhole lids | Why manholes? |
+| 28 | 0:50.9 | 3.3 | Lids flip down into the bottles | Because GUD is LA’s recycled water. |
+| 29 | 0:54.1 | 2.9 | Blue: LA’s recycled water. GUD things come from unexpected places. | GUD things come from unexpected places. |
+| 30 | 0:57.0 | 3.0 | see the good in it all + HORRIBLE · BAD · FANTASTIC | See the good in it all. |
 
 ## Brief checklist
 
@@ -92,8 +92,8 @@ The pitch advances on its own, and each slide is sized to its line at a relaxed 
 | Short, counterintuitive name | GUD, with BAD hidden inside the logo |
 | Title treatment | BAD → GUD logo (slide 18) |
 | Label on the bottle | Real bottles in the aisle (slides 4–10) and the manhole reveal (slide 28) |
-| Print ad, with where and when | Slides 19–20 |
-| Social media ad, with where and when | Slides 21–23 |
+| Print ad, with where and when | Slides 22–23, on the same screen as the guerrilla photos |
+| Social media ad, with where and when | Slides 19–21 |
 | Guerrilla approach, with where and when | Slides 24–26 |
 | At least 2 personas with demographics | Daniel and Maya (slides 3–11) |
 | Make drinking reclaimed water attractive | People try it and like it before learning the source (slides 27–29) |
