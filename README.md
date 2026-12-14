@@ -15,6 +15,8 @@ Open `index.html` in Chrome, press F for full screen, then click or press → to
 
 Needs an internet connection for the fonts (Google Fonts). Everything else is in this folder.
 
+See **PITCH.md** for the brand, script, brief checklist and rebuild notes.
+
 ## Flow
 1. how's your day going? (hook)
 2. Daniel's horrible day → the aisle → HORRIBLE → STILL GUD.
