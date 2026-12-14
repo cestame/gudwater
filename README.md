@@ -1,36 +1,25 @@
-# GUD water
+# GUD water — 60-second pitch
 
-**It’s all the same water.**
+An animated Pecha Kucha pitch for **GUD water**: purified, recycled Los Angeles water with mood labels (HORRIBLE, BAD, GOOD, FANTASTIC) and manhole-cover lids. Built for the Pando / IYA Innovators Forum Prompt 4 (Dec 14, 2026).
 
-An animated, doodly presentation for GUD water: a brand about how we taste the packaging, not the water. Good, bad, horrible, fantastic… it’s the same water with a different sticker.
+**See the good in it all.**
 
-## Watch it
+## Present it
+Open `index.html` in Chrome, press F for full screen, then click or press → to start. It plays on its own in 60 seconds (30 slides).
 
-Open `index.html` in a browser. It plays on its own.
+- Space: pause / resume
+- ← →: skip back / forward
+- C: show / hide the script bar
+- M: mute sound effects and music
+- R: restart
 
-| Key | Does |
-| --- | --- |
-| `Space` | Play / pause |
-| `←` `→` | Previous / next slide |
-| Click | Next slide |
-| `F` | Full screen |
+Needs an internet connection for the fonts (Google Fonts). Everything else is in this folder.
 
-To share it as a link, turn on **GitHub Pages** (Settings → Pages → Deploy from branch → `main` / root). It will be live at `https://cestame.github.io/gudwater/`.
-
-## What’s in here
-
-- `index.html`: the whole presentation in one file (HTML, CSS and a little JavaScript, no build step). The doodles and stickers are drawn in code.
-- `assets/gud-bottle.jpg`: the bottle.
-
-## The slides
-
-1. **GUD water**: it’s all the same water.
-2. **Meet the lineup**: four bottles, four stickers.
-3. **Tasting notes**: crisp, flat, pool-ish, alpine.
-4. **Plot twist**: same water.
-5. **Peel it off**: the stickers fall off and every bottle just says “water.”
-6. **Your eyes drink first**: price, weight, mountains, the color blue.
-7. **The label test**: pour, slap, sip, peel.
-8. **Good. Bad. Horrible. Fantastic.**: you decide.
-9. **Clear bottle. Your sticker.**
-10. **Taste is a label.**
+## Flow
+1. how's your day going? (hook)
+2. Daniel's horrible day → the aisle → HORRIBLE → STILL GUD.
+3. Maya walks into the same aisle → FANTASTIC → ALWAYS GUD.
+4. Most water sells you a label → 63% of blind tasters liked tap or couldn't tell (DC Water)
+5. Our labels: the four characters, BAD hidden inside GUD
+6. Print: LA Magazine + Metro, June 2027 · Social: TikTok + Reels, June 2027 · Guerrilla: sticker-bombed manholes, summer 2027
+7. Manhole lids in Arts District, Echo Park, Boyle Heights, Koreatown flip into the bottles: it's LA's recycled water.
