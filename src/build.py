@@ -1,7 +1,7 @@
 import json, re
 from PIL import Image
 t=open('page.tpl.html').read()
-a=t.index('<div id="b1"'); b=t.index('<button id="replay"')
+a=t.index('<div id="h0"') if '<div id="h0"' in t else t.index('<div id="b1"'); b=t.index('<button id="replay"')
 # keep the closing of #shk/#cam that sits right before the button
 tailclose=t[a:b][t[a:b].rindex('</div></div>\n</div></div>'):]  # last scene close + shk/cam close
 def sz(n,box):
@@ -40,9 +40,9 @@ out.append('<div id="h0" class="layer" data-a="out" data-t="2600"><div class="si
   + '\n</div></div>')
 SHELF=[('b3','GOOD','b'),('b2','BAD',''),('b1','HORRIBLE','r'),('b4','FANTASTIC','b')]
 BX=[1330,1460,1590,1720]
-P=[dict(key='daniel',T=2600,name='Daniel',demo='34 · male · South LA · household income ~$45K · former mechanic, back in school · dad',pick=2,mood='long day.',
-        reveal='STILL GUD.',says='finally, a water that gets my day.',line='“Taking longer. Still growing.”',dd=['tools','mug'],notes=[('soaked.',735,345,-6),('missed the bus.',1330,505,-4),('class ran late.',1540,265,5)]),
-   dict(key='maya',T=9400,name='Maya',demo='22 · female · Boyle Heights · income under $25K · first-gen architecture student · works shifts',pick=3,mood='best day ever.',
+P=[dict(key='daniel',T=2600,name='Daniel',demo='30s · South LA · dad, back in school',pick=2,mood='long day.',
+        reveal='STILL GUD.',says='finally, something that matches my mood.',line='“Taking longer. Still growing.”',dd=['tools','mug'],notes=[('soaked.',735,345,-6),('missed the bus.',1330,505,-4),('class ran late.',1540,265,5)]),
+   dict(key='maya',T=9400,name='Maya',demo='early 20s · Boyle Heights · first-gen college student',pick=3,mood='best day ever.',
         reveal='ALWAYS GUD.',says='okay, it matches my mood!',line='“Quiet doesn’t mean I don’t care.”',dd=['chairs','headphones'])]
 AP,AI=SC.aisle()
 BXS=[487,802,1117,1432]
@@ -59,6 +59,7 @@ for i,p in enumerate(P[:1]):
     bx=BX[p['pick']]; bf,bv,bc=SHELF[p['pick']]
     body=(f'<p class="abs ptitle" data-a="rise" data-t="{T+100}">{p["name"]}</p>'
       f'<p class="abs pdm" data-a="rise" data-t="{T+200}" style="top:146px;width:600px">{p["demo"]}</p>'
+      f'<p class="abs sees" data-a="rise" data-t="{T+600}" style="left:110px;top:196px;width:600px"><span>people see:</span> a dropout dad. <span>really:</span> back in school, still growing.</p>'
       + svg(''.join(path(d,T+120+round(k*1000/len(SCN[i])),420 if len(d)>400 else 220,4 if len(d)>300 else 3) for k,d in enumerate(SCN[i])),'a rainy city street at the end of a long day' if i==0 else 'a sunny campus with trees and a columned building')
       + svg(weather,'rain cloud: a hard day' if i==0 else 'smiling sun: a great day')
       + f'<img class="person" data-a="rise" data-t="{T+100}" src="p/{p["key"]}.png" alt="{p["name"]}, one of our two personas" style="left:{X}px;width:{W}px;height:{H}px">'

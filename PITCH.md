@@ -1,141 +1,144 @@
 # GUD water: pitch notes
 
-Everything about the 60-second GUD water pitch in one place: the brand, the script, how it meets the brief, and how to present or rebuild it.
+Everything about the GUD water pitch in one place: the brand, the script with timings, how it meets the brief, and how to present or rebuild it.
 
-Pando / IYA Innovators Forum, Prompt 4 · December 14, 2026
+Pando / IYA Innovators Forum, Prompt 4 · December 14, 2026 · runs 66.9 seconds, 21 slides, plus a 7-slide click-through appendix
 
 ## The brand
 
-GUD water is a water brand built on second looks. Every bottle wears a label that sounds like a verdict (HORRIBLE, BAD, GOOD or FANTASTIC), but every bottle holds the same purified water, recycled right here in Los Angeles. People pick the label that matches their day, and the bottle answers back: STILL GUD. Each label carries a character people usually misjudge. A wilted daisy is still growing, a spiked dog is loyal underneath, a moth always finds the light, and falling petals make room for what comes next. When the bottle is empty, the character peels off as a sticker. You keep one on your phone, laptop or thermos as a reminder, and give the other to someone you see the good in. The sticker turns a moment of being understood into something you can carry and share. That same second look is what GUD asks of LA's recycled water: what looks unappealing at first is, on reflection, good. GUD things come from unexpected places, so see the good in it all.
+GUD water is a water brand built on second looks. Every bottle wears a label that sounds like a verdict (HORRIBLE, BAD, GOOD or FANTASTIC), but every bottle holds the same purified water, recycled right here in Los Angeles. People pick the label that matches their mood, and only later learn the water inside is identical. Each label carries a character people usually misjudge: a wilted daisy (resilience), a spiked-collar dog (loyalty), a moth (possibility) and falling petals (growth). The stickers peel off, and through #carrytheGUD people keep one and give the other to someone they see the good in. That same second look is what GUD asks of LA's recycled water: what looks unappealing at first is, on reflection, good.
 
 | Line | Words |
 |---|---|
-| Tagline | see the good in it all. |
-| Campaign line | MISUNDERSTOOD. STILL GUD. |
+| Punch line (the one tagline) | choose to see the gud in everything. |
+| Public campaign | #carrytheGUD: keep one sticker, give one to someone you see the good in. |
+| Call to action | join the movement: #seethegud |
 | Brand line | GUD things come from unexpected places. |
-| Social idea | carry the GUD. |
 
-**Logo:** the black letters spell GUD, and the white shapes inside them spell BAD. Look once and it's BAD; look again and it's GUD.
+**Logo:** GUD in blue, with BAD hidden in the shapes inside the letters. In the pitch, a solid blue GUD opens up to show BAD, then lights up as GUD: look twice.
 
 **Lids:** manhole covers, one per neighborhood: Arts District, Echo Park, Boyle Heights, Koreatown.
 
-| Bottle | Label | Character | Second look |
+| Bottle | Label | Character | Stands for |
 |---|---|---|---|
-| 01 | HORRIBLE | wilted daisy | still growing |
-| 02 | BAD | spiked-collar dog | tough outside, loyal inside |
-| 03 | GOOD | moth | always finds the light |
-| 04 | FANTASTIC | falling petals | letting go is part of growing |
+| 01 | HORRIBLE | wilted daisy | resilience |
+| 02 | BAD | spiked-collar dog | loyalty |
+| 03 | GOOD | moth | possibility |
+| 04 | FANTASTIC | falling petals | growth |
+
+## Public statement: #carrytheGUD
+
+Carry the GUD is a participatory campaign that turns GUD's character stickers into symbols of understanding and hope. Through personal stories from artists, public figures, and everyday people, the characters become recognizable expressions of resilience, loyalty, growth, and possibility. Participants keep one sticker and give another to someone whose goodness they recognize, carrying the brand's belief into daily life: choose to see the gud in everything. Free sticker drops at Metro stations and manholes; join the movement: #seethegud.
 
 ## Personas
 
+On screen the personas show only general details; the appendix holds the full profile.
+
 | | Daniel | Maya |
 |---|---|---|
-| Demographics | 34 · male · South LA · household income about $45K | 22 · female · Boyle Heights · income under $25K |
-| Life | former mechanic, back in school, dad | first-gen architecture student, works shifts |
-| His or her day | soaked, missed the bus, class ran late | aced her crit, sun's out, got the internship |
-| Picks | HORRIBLE → STILL GUD. | FANTASTIC → ALWAYS GUD. |
-| Keeps | the daisy sticker, on his thermos | the flower sticker, on her laptop |
-
-Income figures are placeholders.
+| On screen | 30s · South LA · dad, back in school | early 20s · Boyle Heights · first-gen college student |
+| People see / really | a dropout dad / back in school, still growing | quiet / first-gen, working shifts, just landed the internship |
+| Age, gender | 34, male | 22, female |
+| Lives in | South LA (Vermont Square), renting a two-bedroom | Boyle Heights, with her parents and two younger siblings |
+| Income (placeholder) | about $45K household | under $25K, her own from part-time work |
+| Work | former auto mechanic; part-time at a tire shop | barista, 20 hours a week |
+| Education | community college, EV technician certificate | first-gen undergrad, architecture |
+| Gets around | Metro bus, about an hour each way | Metro E Line and a bike |
+| Online | YouTube and Facebook; TikTok through his kid | TikTok and Instagram |
+| Their day / picks | soaked, missed the bus, class ran late / HORRIBLE | aced her crit, sun's out, got the internship / FANTASTIC |
 
 ## Ad placements
 
 | Ad | Where | When |
 |---|---|---|
 | Print: LET YOUR TASTE DECIDE. | LA Magazine (June issue) + Metro stations and bus shelters | June 2027, ahead of LADWP's recycling plant |
-| Social: 10-second blind taste test | TikTok + Instagram Reels, targeted to LA | launches June 2027 |
-| Guerrilla: sticker-bombed manholes, one edition per neighborhood | manholes in Arts District, Echo Park, Boyle Heights, Koreatown | weekends, summer 2027 |
+| Social: 10-second blind taste test + #carrytheGUD posts | TikTok + Instagram Reels, targeted to LA | launches June 2027 |
+| Guerrilla: sticker-bombed manholes, one edition per neighborhood; free sticker drops | manholes in Arts District, Echo Park, Boyle Heights, Koreatown; Metro stations | weekends, summer 2027 |
 
-## Script: 30 slides, exactly 60 seconds
+## Script: 21 slides, 66.9 seconds
 
-The pitch advances on its own. Each line has room for a relaxed pace (about 2.4 words a second) plus a pause, and several moments play silently.
+The pitch advances on its own. Every spoken line runs 2.0 to 2.6 words a second, a relaxed talking pace. Music follows the story: low and minor for Daniel, brighter for Maya, open and uplifting from the reveal on, ducked under the TikTok.
 
-**As one story:** How's your day going? Daniel's day? Horrible. He grabs HORRIBLE. It tells him: still GUD. Then Maya walks in. Her day? Fantastic. Different moods, same water, and they keep the sticker. Most water sells a label. Peel it off, and 63% liked tap or couldn't tell. The label changes the taste. Our labels? Things people misjudge. Look again: BAD becomes GUD. In LA Magazine, on Metro, and on LA's manholes. Which one gets you? Why manholes? Because GUD is LA's recycled water. GUD things come from unexpected places. See the good in it all.
+**As one story:** How's your day going? This is Daniel. People write him off. And today was rough. So he grabs HORRIBLE. Finally, something that matches his mood. Then there's Maya. People overlook her too. But today? Best day ever. She grabs FANTASTIC. But the water they chose… is actually the same. It was GUD. Look twice at our logo: BAD becomes GUD. **Choose to see the gud in everything.** *(breathe)* That's our public campaign: #carrytheGUD. Keep one sticker. Give one to someone you see the good in. *(the full 10-second TikTok plays)* Then it's in LA Magazine… and on Metro. And we sticker-bomb manholes across the city. Why manholes? Because GUD is LA's recycled water. GUD things come from unexpected places. So choose to see the gud in everything.
 
 | # | Starts | Secs | On screen | Say |
 |---|---|---|---|---|
-| 1 | 0:00.0 | 2.1 | Sticker: how’s your day going? | How’s your day going? |
-| 2 | 0:02.0 | 1.0 | Answers + doodles pile on | *(pause)* |
-| 3 | 0:03.0 | 1.6 | Daniel in a rainy street | Daniel’s day? Horrible. |
-| 4 | 0:04.7 | 1.6 | The aisle draws in; labels blurred | *(pause)* |
-| 5 | 0:06.3 | 1.6 | Zoom in: HORRIBLE | He grabs HORRIBLE. |
-| 6 | 0:07.9 | 2.5 | STILL GUD. + Daniel’s bubble | It tells him: still GUD. |
-| 7 | 0:10.4 | 2.1 | Zoom out; Maya walks in | Then Maya walks in. |
-| 8 | 0:12.4 | 1.6 | Her reasons pop in | Her day? Fantastic. |
-| 9 | 0:14.1 | 1.4 | Zoom in: FANTASTIC | *(pause)* |
-| 10 | 0:15.4 | 2.1 | ALWAYS GUD. + Maya’s bubble | Different moods. Same water. |
-| 11 | 0:17.5 | 2.5 | Stickers peel onto thermos and laptop: carry the GUD. | And they keep the sticker. |
-| 12 | 0:20.0 | 2.5 | Brand bottles plaster the screen | Most water sells a label. |
-| 13 | 0:22.4 | 0.9 | Screen covered | *(pause)* |
-| 14 | 0:23.3 | 1.6 | Giant GUD sticker slaps on | Peel it off, |
-| 15 | 0:24.9 | 4.1 | Peel: 63% stat | and 63% liked tap or couldn’t tell. |
-| 16 | 0:29.1 | 2.5 | Bottles fall away; stat stays | The label changes the taste. |
-| 17 | 0:31.5 | 2.5 | Four characters stick on | Our labels? Things people misjudge. |
-| 18 | 0:34.0 | 2.5 | Logo: BAD → GUD | Look again: BAD becomes GUD. |
-| 19 | 0:36.5 | 1.2 | TikTok plays | *(pause)* |
-| 20 | 0:37.6 | 1.2 | Silent clips fan in | *(pause)* |
-| 21 | 0:38.8 | 1.2 | Social WHERE / WHEN card | *(pause)* |
-| 22 | 0:40.0 | 2.1 | Print ad slaps on | In LA Magazine, |
-| 23 | 0:42.1 | 1.4 | Print WHERE / WHEN card | on Metro, |
-| 24 | 0:43.5 | 2.5 | Manhole photo 1 + sticker-bomb LA’s manholes | and on LA’s manholes. |
-| 25 | 0:45.9 | 1.4 | Manhole photo 2 + guerrilla WHERE / WHEN card | *(pause)* |
-| 26 | 0:47.3 | 2.1 | WHICH ONE GETS YOU? | Which one gets you? |
-| 27 | 0:49.4 | 1.5 | Four LA streets with the manhole lids | Why manholes? |
-| 28 | 0:50.9 | 3.3 | Lids flip down into the bottles | Because GUD is LA’s recycled water. |
-| 29 | 0:54.1 | 2.9 | Blue: LA’s recycled water. GUD things come from unexpected places. | GUD things come from unexpected places. |
-| 30 | 0:57.0 | 3.0 | see the good in it all + HORRIBLE · BAD · FANTASTIC | See the good in it all. |
+| 1 | 0:00.0 | 2.0 | Blank screen, sticker: how's your day going? | How's your day going? |
+| 2 | 0:02.0 | 0.6 | Mood words pile on as die-cut stickers; kids' voices call them out | *(pause)* |
+| 3 | 0:02.6 | 3.2 | Daniel in a rainy street + people see / really | This is Daniel. People write him off. |
+| 4 | 0:05.8 | 1.7 | The water aisle draws in | And today was rough. |
+| 5 | 0:07.5 | 1.6 | Zoom in on HORRIBLE | So he grabs HORRIBLE. |
+| 6 | 0:09.1 | 2.8 | Daniel's bubble | Finally, something that matches his mood. |
+| 7 | 0:11.9 | 3.1 | Maya in the same aisle + people see / really | Then there's Maya. People overlook her too. |
+| 8 | 0:15.0 | 2.2 | Her reasons pop in | But today? Best day ever. |
+| 9 | 0:17.2 | 1.6 | Zoom in on FANTASTIC | She grabs FANTASTIC. |
+| 10a | 0:18.8 | 2.3 | Daniel and Maya with their bottles: the water they chose… | But the water they chose… |
+| 10b | 0:21.1 | 2.9 | The other GUD bottles fade in behind them; IS ACTUALLY THE SAME! IT WAS [GUD]; every sticker peels off and floats | …is actually the same. It was GUD. |
+| 10c | 0:24.0 | 3.4 | Zoom into the solid GUD; BAD appears inside, then GUD lights up: look twice | Look twice at our logo: BAD becomes GUD. |
+| 10d | 0:27.4 | 3.2 | choose to see the gud in everything. | Choose to see the gud in everything. *(breathe)* |
+| 10e | 0:30.6 | 8.6 | Red screen, white words: #carrytheGUD + PUBLIC CAMPAIGN; four photos of the stickers out in the world fly out of the label; sticker drops; keep one, give one; join the movement: #seethegud | That's our public campaign: #carrytheGUD. Keep one sticker. Give one to someone you see the good in. |
+| 11 | 0:39.2 | 3.8 | Blue screen, full TikTok starts; stickers land around it; blind taste test writes itself | *(TikTok)* |
+| 12 | 0:43.0 | 3.2 | #carrytheGUD posts fan out behind the phone | *(TikTok)* |
+| 13 | 0:46.2 | 3.2 | Social WHERE / WHEN card | *(TikTok)* |
+| 14 | 0:49.4 | 2.2 | Print ad | Then it's in LA Magazine… |
+| 15 | 0:51.6 | 1.4 | Print WHERE / WHEN card | …and on Metro. |
+| 16 | 0:53.0 | 2.7 | Manhole photo 1 | And we sticker-bomb manholes across the city. |
+| 17 | 0:55.7 | 1.0 | Manhole photo 2 + guerrilla WHERE / WHEN card | *(pause)* |
+| 18 | 0:56.7 | 1.4 | Four LA streets with the manhole lids | Why manholes? |
+| 19 | 0:58.1 | 3.0 | Lids flip down onto the bottles | Because GUD is LA's recycled water. |
+| 20 | 1:01.1 | 2.5 | Blue screen: it's LA's recycled water | GUD things come from unexpected places. |
+| 21 | 1:03.6 | 3.3 | choose to see the gud in everything, whether it's HORRIBLE · BAD · FANTASTIC | So choose to see the gud in everything. |
 
 ## Brief checklist
 
 | The brief asks for | Where it is |
 |---|---|
-| Short, counterintuitive name | GUD, with BAD hidden inside the logo |
-| Title treatment | BAD → GUD logo (slide 18) |
-| Label on the bottle | Real bottles in the aisle (slides 4–10) and the manhole reveal (slide 28) |
-| Print ad, with where and when | Slides 22–23, on the same screen as the guerrilla photos |
-| Social media ad, with where and when | Slides 19–21 |
-| Guerrilla approach, with where and when | Slides 24–26 |
-| At least 2 personas with demographics | Daniel and Maya (slides 3–11) |
-| Make drinking reclaimed water attractive | People try it and like it before learning the source (slides 27–29) |
-| Appeal from disadvantaged to elite | Same water and labels in every neighborhood, from Boyle Heights to the Arts District; the luxury bottle wall shows the elite market |
+| Short, counterintuitive name | GUD, with BAD revealed inside the logo (slide 10) |
+| Title treatment | Solid GUD opens to show BAD, then lights up as GUD (slide 10) |
+| Label on the bottle | The aisle (slides 4–9), the bottle crowd (slide 10), the manhole lids (slide 19) |
+| Print ad, with where and when | Slides 14–15 |
+| Social media ad, with where and when | Slides 11–13 |
+| Guerrilla approach, with where and when | Slides 16–17 |
+| At least 2 personas with demographics | Daniel and Maya (slides 3–9; full detail in appendix 3) |
+| Public statement | #carrytheGUD (slide 10; full statement in appendix 2) |
+| Make drinking reclaimed water attractive | People pick it and like it before learning the source (slides 18–20) |
+| Appeal from disadvantaged to elite | Every neighborhood edition from Boyle Heights to the Arts District, LA Magazine, and the TikTok test against Erewhon (slides 11–17) |
+
+**Appendix (click-through after the end):** 1 the four labels · 2 Carry the GUD statement · 3 personas in detail · 4 the 63% blind-test stat · 5 where and when · 6 expected questions · 7 this checklist.
 
 **For Q&A:** the brief warns that some communities distrust public agencies on health. GUD's answer is to put taste first and the reveal last, so people judge the water before anyone asks them to trust an agency.
 
-**Source:** [DC Water blind taste test](https://www.dcwater.com/whats-going-on/news/dc-tap-water-defeats-bottled-water-blind-taste-test) for the 63% stat. Pando Prompt P4 for the LADWP (end of 2027) and MWD (2032) dates.
+**Sources:** [DC Water blind taste test](https://www.dcwater.com/whats-going-on/news/dc-tap-water-defeats-bottled-water-blind-taste-test) for the 63% stat. Pando Prompt P4 for the LADWP (end of 2027) and MWD (2032) dates.
 
 ## Presenting
 
-1. Open `index.html` in Chrome.
-2. Press F for full screen.
-3. Click, or press →, to start.
-
-It runs 60 seconds by itself.
+1. Open `index.html` in Chrome, press F for full screen.
+2. Click, or press →, to start. It runs about 67 seconds by itself.
+3. After the end, → or **Appendix** steps through the backup slides.
 
 | Key | Does |
 |---|---|
 | Space | pause / resume |
 | ← → | skip a slide |
 | C | show / hide the script bar |
-| M | mute sound effects and music |
+| M | mute voices, sound effects and music |
 | R | restart |
 
 Fonts load from Google Fonts, so stay online. Before presenting, test on the presenting computer with sound on, and screen-record a backup.
 
 ## Rebuilding
 
-`index.html` is generated. Edit `src/page.tpl.html` and `src/build.py`, then rebuild.
+**`index.html` is now the source of truth.** It was edited directly after the last full build, and `src/page.tpl.html` is kept in step with it. Don't run `src/build.py` on its own: it regenerates older versions of the hook, personas and reveal and would undo the current scenes.
 
 | File | What it is |
 |---|---|
-| `src/page.tpl.html` | Template: styles, timing engine, slide timings, script lines |
-| `src/build.py` | Builds every scene: hook, personas, aisle, carry the GUD, ads, guerrilla, manholes, reveal |
-| `src/scene.py` | The doodle drawings: city, campus, aisle, bottles, arrows |
-| `src/stickers.json` | Bottle-wall sticker positions |
-| `src/oneline.json`, `src/frame.json` | One-line doodle paths |
+| `index.html` | The pitch: styles, timing engine (`CUM` slide lengths, `CUT` skipped slides, `SUB` script lines), every scene, the appendix |
+| `src/page.tpl.html` | Same content as `index.html`, kept in step |
+| `src/tools/reveal_scene.py` | Rebuilds slide 10 (bottle crowd, sticker peel, logo zoom, punch line, red #carrytheGUD screen) in both files; run from the repo root |
+| `src/tools/split_stickers.py` | Splits `r1`–`r4.jpg` into sticker-free bottles (`rN_plain.jpg`) and sticker layers (`rN_stk.png`) |
+| `src/tools/hook_voices.py`, `voices_tts.py` | Make `hook_voices.mp3`, the kids calling out mood words (needs `pip install espeakng-loader`). The voices are synthesized; a real recording can replace the file |
+| `src/build.py`, `src/scene.py` | Original generator for the doodled scenes (see the warning above) |
 
-**Rebuild steps:**
+**Changing slide timing:** slide lengths are in `CUM` (milliseconds); slides listed in `CUT` have zero length and are skipped. Lines inside the long reveal scene are timed in the list just before `BEATS.forEach` in `play()`.
 
-1. Copy `scene.py` to `/tmp/`.
-2. Run `python3 src/build.py` from a folder that has `page.tpl.html`, `stickers.json`, the JSON files and the image assets.
-
-**Changing slide timing:** each slide's length is in `CUM` in the template. Times are in milliseconds and must total 60000. The script lines are in `SUB`.
+**Assets added in this version:** `hook_voices.mp3`, `post1`–`4.jpg` (#carrytheGUD posts), `see1`–`4.jpg` (stickers out in the world), `logo_gud_solid.png`, `rN_plain.jpg`, `rN_stk.png`. The four side clips (`side_a`–`d.mp4`) were removed.
