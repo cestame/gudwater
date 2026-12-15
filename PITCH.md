@@ -2,7 +2,7 @@
 
 Everything about the GUD water pitch in one place: the brand, the script with timings, how it meets the brief, and how to present or rebuild it.
 
-Pando / IYA Innovators Forum, Prompt 4 · December 14, 2026 · runs 66.9 seconds, 21 slides, plus a 7-slide click-through appendix
+Pando / IYA Innovators Forum, Prompt 4 · December 14, 2026 · runs exactly 60 seconds, 21 slides, plus a 7-slide click-through appendix
 
 ## The brand
 
@@ -55,39 +55,39 @@ On screen the personas show only general details; the appendix holds the full pr
 | Social: 10-second blind taste test + #carrytheGUD posts | TikTok + Instagram Reels, targeted to LA | launches June 2027 |
 | Guerrilla: sticker-bombed manholes, one edition per neighborhood; free sticker drops | manholes in Arts District, Echo Park, Boyle Heights, Koreatown; Metro stations | weekends, summer 2027 |
 
-## Script: 21 slides, 66.9 seconds
+## Script: 21 slides, 60 seconds
 
-The pitch advances on its own. Every spoken line runs 2.0 to 2.6 words a second, a relaxed talking pace. Music follows the story: low and minor for Daniel, brighter for Maya, open and uplifting from the reveal on, ducked under the TikTok.
+The pitch advances on its own. Every spoken line runs about 2.0 to 2.6 words a second, a relaxed talking pace. Music follows the story: low and minor for Daniel, brighter for Maya, open and uplifting from the reveal on, ducked under the TikTok.
 
-**As one story:** How's your day going? This is Daniel. People write him off. And today was rough. So he grabs HORRIBLE. Finally, something that matches his mood. Then there's Maya. People overlook her too. But today? Best day ever. She grabs FANTASTIC. But the water they chose… is actually the same. It was GUD. Look twice at our logo: BAD becomes GUD. **Choose to see the gud in everything.** *(breathe)* That's our public campaign: #carrytheGUD. Keep one sticker. Give one to someone you see the good in. *(the full 10-second TikTok plays)* Then it's in LA Magazine… and on Metro. And we sticker-bomb manholes across the city. Why manholes? Because GUD is LA's recycled water. GUD things come from unexpected places. So choose to see the gud in everything.
+**As one story:** How's your day going? This is Daniel. People write him off. And today was rough. So he grabs HORRIBLE. Finally, something that matches his mood. Then there's Maya. People overlook her too. But today? Best day ever. She grabs FANTASTIC. But the water they chose… is actually the same. It was GUD. Look twice: BAD becomes GUD. **Choose to see the gud in everything.** *(breathe)* That's our public campaign: #carrytheGUD. Keep one. Give one to someone you see the good in. *(the full 10-second TikTok plays)* Then it's in LA Magazine… and on Metro. And we sticker-bomb manholes across the city. Why manholes? Because GUD is LA's recycled water. GUD things come from unexpected places. Choose to see the gud in everything.
 
 | # | Starts | Secs | On screen | Say |
 |---|---|---|---|---|
-| 1 | 0:00.0 | 2.0 | Blank screen, sticker: how's your day going? | How's your day going? |
-| 2 | 0:02.0 | 0.6 | Mood words pile on as die-cut stickers; kids' voices call them out | *(pause)* |
-| 3 | 0:02.6 | 3.2 | Daniel in a rainy street + people see / really | This is Daniel. People write him off. |
-| 4 | 0:05.8 | 1.7 | The water aisle draws in | And today was rough. |
-| 5 | 0:07.5 | 1.6 | Zoom in on HORRIBLE | So he grabs HORRIBLE. |
-| 6 | 0:09.1 | 2.8 | Daniel's bubble | Finally, something that matches his mood. |
-| 7 | 0:11.9 | 3.1 | Maya in the same aisle + people see / really | Then there's Maya. People overlook her too. |
-| 8 | 0:15.0 | 2.2 | Her reasons pop in | But today? Best day ever. |
-| 9 | 0:17.2 | 1.6 | Zoom in on FANTASTIC | She grabs FANTASTIC. |
-| 10a | 0:18.8 | 2.3 | Daniel and Maya with their bottles: the water they chose… | But the water they chose… |
-| 10b | 0:21.1 | 2.9 | The other GUD bottles fade in behind them; IS ACTUALLY THE SAME! IT WAS [GUD]; every sticker peels off and floats | …is actually the same. It was GUD. |
-| 10c | 0:24.0 | 3.4 | Zoom into the solid GUD; BAD appears inside, then GUD lights up: look twice | Look twice at our logo: BAD becomes GUD. |
-| 10d | 0:27.4 | 3.2 | choose to see the gud in everything. | Choose to see the gud in everything. *(breathe)* |
-| 10e | 0:30.6 | 8.6 | Red screen, white words: #carrytheGUD + PUBLIC CAMPAIGN; four photos of the stickers out in the world fly out of the label; sticker drops; keep one, give one; join the movement: #seethegud | That's our public campaign: #carrytheGUD. Keep one sticker. Give one to someone you see the good in. |
-| 11 | 0:39.2 | 3.8 | Blue screen, full TikTok starts; stickers land around it; blind taste test writes itself | *(TikTok)* |
-| 12 | 0:43.0 | 3.2 | #carrytheGUD posts fan out behind the phone | *(TikTok)* |
-| 13 | 0:46.2 | 3.2 | Social WHERE / WHEN card | *(TikTok)* |
-| 14 | 0:49.4 | 2.2 | Print ad | Then it's in LA Magazine… |
-| 15 | 0:51.6 | 1.4 | Print WHERE / WHEN card | …and on Metro. |
-| 16 | 0:53.0 | 2.7 | Manhole photo 1 | And we sticker-bomb manholes across the city. |
-| 17 | 0:55.7 | 1.0 | Manhole photo 2 + guerrilla WHERE / WHEN card | *(pause)* |
-| 18 | 0:56.7 | 1.4 | Four LA streets with the manhole lids | Why manholes? |
-| 19 | 0:58.1 | 3.0 | Lids flip down onto the bottles | Because GUD is LA's recycled water. |
-| 20 | 1:01.1 | 2.5 | Blue screen: it's LA's recycled water | GUD things come from unexpected places. |
-| 21 | 1:03.6 | 3.3 | choose to see the gud in everything, whether it's HORRIBLE · BAD · FANTASTIC | So choose to see the gud in everything. |
+| 1 | 0:00.0 | 1.8 | Blank screen, sticker: how's your day going? | How's your day going? |
+| 2 | 0:01.8 | 0.6 | Mood words pile on as die-cut stickers; kids' voices call them out | *(pause)* |
+| 3 | 0:02.4 | 3.0 | Daniel in a rainy street + people see / really | This is Daniel. People write him off. |
+| 4 | 0:05.4 | 1.6 | The water aisle draws in | And today was rough. |
+| 5 | 0:07.0 | 1.5 | Zoom in on HORRIBLE | So he grabs HORRIBLE. |
+| 6 | 0:08.5 | 2.5 | Daniel's bubble | Finally, something that matches his mood. |
+| 7 | 0:11.0 | 2.9 | Maya in the same aisle + people see / really | Then there's Maya. People overlook her too. |
+| 8 | 0:13.9 | 2.0 | Her reasons pop in | But today? Best day ever. |
+| 9 | 0:15.9 | 1.3 | Zoom in on FANTASTIC | She grabs FANTASTIC. |
+| 10a | 0:17.2 | 2.4 | Daniel and Maya with their bottles: the water they chose… | But the water they chose… |
+| 10b | 0:19.6 | 2.8 | The other GUD bottles fade in; IS ACTUALLY THE SAME! IT WAS [GUD logo]; every sticker peels off and floats | …is actually the same. It was GUD. |
+| 10c | 0:22.4 | 2.3 | Zoom into the logo; BAD appears inside in red, then GUD lights up: look twice | Look twice: BAD becomes GUD. |
+| 10d | 0:24.7 | 2.8 | choose to see the gud in everything. | Choose to see the gud in everything. |
+| 10e | 0:27.5 | 6.8 | Red screen, white words: #carrytheGUD + PUBLIC CAMPAIGN; four photos of the stickers out in the world fly out of the label; sticker drops; keep one, give one; join the movement: #seethegud | That's our public campaign: #carrytheGUD. Keep one. Give one to someone you see the good in. |
+| 11 | 0:34.3 | 3.8 | Blue screen, full TikTok starts; stickers land around it; blind taste test writes itself | *(TikTok)* |
+| 12 | 0:38.1 | 3.2 | #carrytheGUD posts fan out behind the phone | *(TikTok)* |
+| 13 | 0:41.3 | 3.2 | Social WHERE / WHEN card | *(TikTok)* |
+| 14 | 0:44.5 | 2.0 | Print ad | Then it's in LA Magazine… |
+| 15 | 0:46.5 | 1.2 | Print WHERE / WHEN card | …and on Metro. |
+| 16 | 0:47.7 | 2.7 | Manhole photo 1 | And we sticker-bomb manholes across the city. |
+| 17 | 0:50.4 | 0.5 | Manhole photo 2 + guerrilla WHERE / WHEN card | *(beat)* |
+| 18 | 0:50.9 | 1.2 | Four LA streets with the manhole lids | Why manholes? |
+| 19 | 0:52.1 | 2.6 | Lids flip down onto the bottles | Because GUD is LA's recycled water. |
+| 20 | 0:54.7 | 2.3 | Blue screen: it's LA's recycled water | GUD things come from unexpected places. |
+| 21 | 0:57.0 | 3.0 | choose to see the gud in everything, whether it's HORRIBLE · BAD · FANTASTIC | Choose to see the gud in everything. |
 
 ## Brief checklist
 
@@ -113,7 +113,7 @@ The pitch advances on its own. Every spoken line runs 2.0 to 2.6 words a second,
 ## Presenting
 
 1. Open `index.html` in Chrome, press F for full screen.
-2. Click, or press →, to start. It runs about 67 seconds by itself.
+2. Click, or press →, to start. It runs exactly 60 seconds by itself.
 3. After the end, → or **Appendix** steps through the backup slides.
 
 | Key | Does |

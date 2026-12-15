@@ -2,7 +2,7 @@
 # Run from the repo root: python3 src/tools/reveal_scene.py  (edits index.html and src/page.tpl.html in place)
 import random, re
 random.seed(5)
-DUR=20400
+DUR=17100
 A=lambda s:round(16200+s*1000*1500/DUR)
 fo="font:700 52px/1 'Caveat','Brush Script MT',cursive;color:#fff"
 def bottle(n,l,t,w,h,at_in,anim,peel_at,px,pr,alt):
@@ -10,7 +10,7 @@ def bottle(n,l,t,w,h,at_in,anim,peel_at,px,pr,alt):
     tx,ty=random.randint(120,1800),random.randint(120,960)
     sc=round(random.uniform(1.0,1.35),2); fd=round(random.uniform(2.6,4.2),1)
     return (f'<div class="abs real bt" data-a="{anim}" data-t="{at_in}" style="left:{l}px;top:{t}px;width:{w}px;height:{h}px">'
-            f'<div class="pg" data-a="hide" data-t="{A(5.0)}"><img src="r{n}_plain.jpg" alt="{alt}"></div>'
+            f'<div class="pg" data-a="hide" data-t="{A(4.85)}"><img src="r{n}_plain.jpg" alt="{alt}"></div>'
             f'<div class="pk" data-a="peeloff" data-t="{peel_at}" style="--px:{round(tx-cx)}px;--py:{round(ty-cy)}px;--pr:{pr}deg;--ps:{sc}">'
             f'<div class="fl" data-a="float" data-t="{peel_at+20}" style="--fd:{fd}s"><img src="r{n}_stk.png" alt=""></div></div></div>')
 def fly(src,alt,l,t,w,h,at):
@@ -43,40 +43,40 @@ css=('<style>.go [data-a=bob]{}.go .bob{animation:bob 3.2s ease-in-out infinite}
  '.go .snapin img{animation:kb 7s ease-in-out infinite alternate}@keyframes kb{from{transform:scale(1)}to{transform:scale(1.12) translate(-2%,2%)}}'
  '.go [data-a=lshr]{animation-name:lshr;animation-duration:900ms;animation-timing-function:cubic-bezier(.5,0,.2,1)}@keyframes lshr{from{transform:none}to{transform:translateY(-70px) scale(.7)}}'
  '@media (prefers-reduced-motion:reduce){.go .bob,.go .snapin img{animation:none}}</style>\n')
-people=(f'<div data-a="hide" data-t="{A(5.0)}"><img class="abs" data-a="rise" data-t="{A(.2)}" src="p/daniel.png" alt="Daniel" style="left:-63px;top:360px;width:726px;height:720px">'
+people=(f'<div data-a="hide" data-t="{A(4.85)}"><img class="abs" data-a="rise" data-t="{A(.2)}" src="p/daniel.png" alt="Daniel" style="left:-63px;top:360px;width:726px;height:720px">'
  f'<img class="abs" data-a="rise" data-t="{A(.4)}" src="p/maya.png" alt="Maya" style="left:1110px;top:360px;width:754px;height:720px"></div>'
  + bottle('1',700,330,140,372,A(.3),'drop',A(3.7),-120,-30,'Daniel’s HORRIBLE bottle')
  + bottle('4',880,330,140,372,A(.5),'drop',A(3.8),120,30,'Maya’s FANTASTIC bottle')
- + f'<div class="abs" data-a="hide" data-t="{A(5.0)}" style="left:0;top:0;width:1920px;height:300px"><p class="abs carry" data-a="write" data-t="{A(.6)}" style="font-size:104px;color:#17171B">the water they chose…</p></div>')
+ + f'<div class="abs" data-a="hide" data-t="{A(4.85)}" style="left:0;top:0;width:1920px;height:300px"><p class="abs carry" data-a="write" data-t="{A(.6)}" style="font-size:104px;color:#17171B">the water they chose…</p></div>')
 stamp1=(f'<div class="stk" style="left:860px;top:430px;--r:-5deg;transform:translate(-50%,-50%) rotate(var(--r));z-index:5"><div class="pill r" data-a="slap" data-t="{A(2.7)}" data-shake="2" style="font-size:92px;padding:20px 44px">is actually the same!</div></div>')
-stamp2=(f'<div class="abs" data-a="gz" data-t="{A(5.0)}" style="left:0;top:0;width:1920px;height:1080px;transform-origin:1050px 590px;z-index:6">'
+stamp2=(f'<div class="abs" data-a="gz" data-t="{A(4.6)}" style="left:0;top:0;width:1920px;height:1080px;transform-origin:1050px 590px;z-index:6">'
  f'<div class="stk" style="left:880px;top:590px;--r:4deg;transform:translate(-50%,-50%) rotate(var(--r))"><div class="pill b" data-a="slap" data-t="{A(3.3)}" data-shake="1" style="font-size:96px;padding:14px 44px;gap:26px;align-items:center">it was <img src="logo_gud_solid.png" alt="GUD" style="height:112px;width:auto;display:block"></div></div></div>')
-logo=(f'<div class="abs" data-a="hide" data-t="{A(8.6)}" style="left:0;top:0;width:1920px;height:1080px;z-index:6">'
- f'<div class="stk" style="left:510px;top:305px;--r:-3deg"><div class="card lg" data-a="fadein" data-t="{A(5.75)}" style="width:900px;height:470px;border-radius:235px"><div class="lgw">'
- f'<img src="logo_gud_solid.png" alt="GUD logo, filled in"><div data-a="hide" data-t="{A(7.4)}" style="position:absolute;inset:0"><img data-a="fadein" data-t="{A(6.4)}" data-shake="1" src="logo_bad.png" alt="BAD hidden inside GUD" style="position:absolute;inset:0;width:100%;height:100%"></div>'
- f'<img data-a="glow" data-t="{A(7.4)}" data-shake="2" src="logo_gud_blue.png" alt=""></div></div></div>'
- f'<p class="abs" data-a="write" data-t="{A(6.0)}" style="left:0;top:830px;width:1920px;text-align:center;margin:0;font:700 72px/1 \'Caveat\',\'Brush Script MT\',cursive;color:#2C6BE0">look twice.</p></div>')
-punch=(f'<div class="stk" style="left:960px;top:540px;--r:-2deg;transform:translate(-50%,-50%) rotate(var(--r));z-index:7"><div class="pill" data-a="slap" data-t="{A(8.7)}" data-shake="2" style="font-size:110px;padding:34px 80px;flex-direction:column;align-items:center;text-align:center;line-height:1.08"><span>choose to see</span><span class="b">the gud in everything.</span></div></div>')
-red=(f'<div class="abs" data-a="fadein" data-t="{A(11.8)}" style="left:0;top:0;width:1920px;height:1080px;background:#D24E36;z-index:7"></div>'
- f'<div class="abs" data-a="lshr" data-t="{A(12.3)}" style="left:0;top:0;width:1920px;height:1080px;transform-origin:960px 540px;z-index:8">'
- f'<div class="stk" style="left:960px;top:540px;--r:-2deg;transform:translate(-50%,-50%) rotate(var(--r))"><div class="pill" data-a="fadein" data-t="{A(11.8)}" style="font-size:110px;padding:30px 76px;flex-direction:column;align-items:center;text-align:center;line-height:1.08;background:#D24E36;color:#fff;border:4px solid #fff;box-shadow:none"><span>choose to see</span><span>the gud in everything.</span></div></div></div>')
-Z=11.8
+logo=(f'<div class="abs" data-a="hide" data-t="{A(7.4)}" style="left:0;top:0;width:1920px;height:1080px;z-index:6">'
+ f'<div class="stk" style="left:510px;top:305px;--r:-3deg"><div class="card lg" data-a="fadein" data-t="{A(5.5)}" style="width:900px;height:470px;border-radius:235px"><div class="lgw">'
+ f'<img src="logo_gud_solid.png" alt="GUD logo, filled in"><div data-a="hide" data-t="{A(6.8)}" style="position:absolute;inset:0"><img data-a="fadein" data-t="{A(6.0)}" data-shake="1" src="logo_bad.png" alt="BAD hidden inside GUD" style="position:absolute;inset:0;width:100%;height:100%"></div>'
+ f'<img data-a="glow" data-t="{A(6.8)}" data-shake="2" src="logo_gud_blue.png" alt=""></div></div></div>'
+ f'<p class="abs" data-a="write" data-t="{A(5.7)}" style="left:0;top:830px;width:1920px;text-align:center;margin:0;font:700 72px/1 \'Caveat\',\'Brush Script MT\',cursive;color:#2C6BE0">look twice.</p></div>')
+punch=(f'<div class="stk" style="left:960px;top:540px;--r:-2deg;transform:translate(-50%,-50%) rotate(var(--r));z-index:7"><div class="pill" data-a="slap" data-t="{A(7.5)}" data-shake="2" style="font-size:110px;padding:34px 80px;flex-direction:column;align-items:center;text-align:center;line-height:1.08"><span>choose to see</span><span class="b">the gud in everything.</span></div></div>')
+red=(f'<div class="abs" data-a="fadein" data-t="{A(10.2)}" style="left:0;top:0;width:1920px;height:1080px;background:#D24E36;z-index:7"></div>'
+ f'<div class="abs" data-a="lshr" data-t="{A(10.6)}" style="left:0;top:0;width:1920px;height:1080px;transform-origin:960px 540px;z-index:8">'
+ f'<div class="stk" style="left:960px;top:540px;--r:-2deg;transform:translate(-50%,-50%) rotate(var(--r))"><div class="pill" data-a="fadein" data-t="{A(10.2)}" style="font-size:110px;padding:30px 76px;flex-direction:column;align-items:center;text-align:center;line-height:1.08;background:#D24E36;color:#fff;border:4px solid #fff;box-shadow:none"><span>choose to see</span><span>the gud in everything.</span></div></div></div>')
+Z=10.2
 camp=(f'<p class="abs" data-a="rise" data-t="{A(Z+.6)}" style="left:0;top:36px;width:1920px;text-align:center;margin:0;z-index:8;font:400 84px/1 \'Bagel Fat One\',\'Trebuchet MS\',sans-serif;color:#fff">#carrytheGUD</p>'
  f'<div class="stk" style="left:1395px;top:58px;--r:8deg;transform:translate(-50%,-50%) rotate(var(--r));z-index:9"><div class="pill r" data-a="slap" data-t="{A(Z+1.4)}" data-shake="1" style="font-size:34px;padding:8px 20px;background:none;color:#fff;border:3px solid #fff;box-shadow:none">PUBLIC CAMPAIGN</div></div>'
  f'<p class="abs" data-a="rise" data-t="{A(Z+1.0)}" style="left:0;top:138px;width:1920px;text-align:center;margin:0;z-index:8;font:700 32px/1.2 \'DM Sans\',Arial,sans-serif;color:#fff">a participatory campaign, told through stories from LA artists, public figures and everyday people</p>'
 
- + photo('see1.jpg','GUD stickers covering a phone case',45,190,-6,A(Z+1.6))
- + photo('see2.jpg','GUD stickers on a street bulletin board',1540,185,5,A(Z+2.1))
- + photo('see3.jpg','GUD stickers on a laptop at a campus table',55,575,4,A(Z+2.6))
- + photo('see4.jpg','a hand pressing a GUD sticker onto a street pole',1530,580,-5,A(Z+3.1))
- + f'<p class="abs" data-a="rise" data-t="{A(Z+4.0)}" style="left:0;top:650px;width:1920px;text-align:center;margin:0;z-index:8;font:700 30px/1.2 \'DM Sans\',Arial,sans-serif;color:#fff">free sticker drops at Metro stations and manholes</p>'
- + f'<div class="stk" style="left:960px;top:745px;--r:-2deg;transform:translate(-50%,-50%) rotate(var(--r));z-index:9"><div class="pill r" data-a="slap" data-t="{A(Z+4.4)}" data-shake="1" style="font-size:38px;background:none;color:#fff;border:3px solid #fff;box-shadow:none">keep one. give one to someone you see the good in.</div></div>'
- + f'<p class="abs" data-a="slap" data-a2="" data-t="{A(Z+5.4)}" data-shake="2" style="left:0;top:805px;width:1920px;text-align:center;margin:0;z-index:9;font:400 60px/1 \'Bagel Fat One\',\'Trebuchet MS\',sans-serif;color:#fff">join the movement: #seethegud</p>')
+ + photo('see1.jpg','GUD stickers covering a phone case',45,190,-6,A(Z+1.2))
+ + photo('see2.jpg','GUD stickers on a street bulletin board',1540,185,5,A(Z+1.6))
+ + photo('see3.jpg','GUD stickers on a laptop at a campus table',55,575,4,A(Z+2.0))
+ + photo('see4.jpg','a hand pressing a GUD sticker onto a street pole',1530,580,-5,A(Z+2.4))
+ + f'<p class="abs" data-a="rise" data-t="{A(Z+3.0)}" style="left:0;top:650px;width:1920px;text-align:center;margin:0;z-index:8;font:700 30px/1.2 \'DM Sans\',Arial,sans-serif;color:#fff">free sticker drops at Metro stations and manholes</p>'
+ + f'<div class="stk" style="left:960px;top:745px;--r:-2deg;transform:translate(-50%,-50%) rotate(var(--r));z-index:9"><div class="pill r" data-a="slap" data-t="{A(Z+3.6)}" data-shake="1" style="font-size:38px;background:none;color:#fff;border:3px solid #fff;box-shadow:none">keep one. give one to someone you see the good in.</div></div>'
+ + f'<p class="abs" data-a="slap" data-a2="" data-t="{A(Z+4.6)}" data-shake="2" style="left:0;top:805px;width:1920px;text-align:center;margin:0;z-index:9;font:400 60px/1 \'Bagel Fat One\',\'Trebuchet MS\',sans-serif;color:#fff">join the movement: #seethegud</p>')
 inner=(f'<div class="sin" style="background:#fff;overflow:hidden" data-a="in" data-t="16200">\n'+css
- + crowd + people + f'<div data-a="hide" data-t="{A(5.0)}">'+stamp1+'</div>'
+ + crowd + people + f'<div data-a="hide" data-t="{A(4.85)}">'+stamp1+'</div>'
  + stamp2 + logo + punch + red + camp + '\n</div></div>\n<div id="mh"')
-SUBS=(f"[[{A(.3)},'But the water they chose…'],[{A(2.3)},'…is actually the same. It was GUD.'],[{A(5.2)},'Look twice at our logo: BAD becomes GUD.'],"
-      f"[{A(8.6)},'Choose to see the gud in everything.'],[{A(11.8)},''],[{A(12.4)},'That’s our public campaign: #carrytheGUD.'],[{A(15.6)},'Keep one sticker. Give one to someone you see the good in.']].forEach")
+SUBS=(f"[[{A(.3)},'But the water they chose…'],[{A(2.4)},'…is actually the same. It was GUD.'],[{A(5.2)},'Look twice: BAD becomes GUD.'],"
+      f"[{A(7.5)},'Choose to see the gud in everything.'],[{A(10.3)},'That’s our public campaign: #carrytheGUD.'],[{A(12.7)},'Keep one. Give one to someone you see the good in.']].forEach")
 # stickers land on the social screen
 def sfly(src,alt,l,t,w,h,at,r):
     fx=960-(l+w//2); fy=540-(t+h//2)

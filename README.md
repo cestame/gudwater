@@ -5,7 +5,7 @@ An animated pitch for **GUD water**: purified, recycled Los Angeles water with m
 **Choose to see the gud in everything.**
 
 ## Present it
-Open `index.html` in Chrome. It starts on a blank screen with only *how's your day going?* Click or press → to start. It plays on its own in about 67 seconds (21 slides), then shows **Appendix** and **Replay** buttons.
+Open `index.html` in Chrome. It starts on a blank screen with only *how's your day going?* Click or press → to start. It plays on its own in exactly 60 seconds (21 slides), then shows **Appendix** and **Replay** buttons.
 
 - Space: pause / resume
 - ← →: skip back / forward
@@ -23,7 +23,7 @@ See **PITCH.md** for the brand, the full script with timings, the brief checklis
 1. **Hook:** how's your day going? Mood words pile on as die-cut stickers while kids call them out.
 2. **Daniel** (people write him off) has a rough day and grabs HORRIBLE: finally, something that matches his mood.
 3. **Maya** (people overlook her too) has her best day ever and grabs FANTASTIC.
-4. **The reveal:** the water they chose… is actually the same. Every other GUD bottle crowds in, every sticker peels off, and "it was GUD" zooms into the logo: look twice, BAD becomes GUD.
+4. **The reveal:** the water they chose… is actually the same. Every other GUD bottle crowds in, every sticker peels off, and "it was GUD" zooms into the logo: look twice: BAD becomes GUD.
 5. **Punch line:** choose to see the gud in everything.
 6. **Public campaign, #carrytheGUD:** keep one sticker, give one to someone you see the good in. Photos of the stickers out in the world; free sticker drops at Metro stations and manholes; join the movement: #seethegud.
 7. **Social:** the full 10-second TikTok blind taste test, with #carrytheGUD posts behind it.
