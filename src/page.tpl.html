@@ -393,7 +393,10 @@ pl.innerHTML=DATA.items.map((o,i)=>{
 cov.innerHTML=[].map((o,i)=>{o.dx=-100;o.spin=60;return stk(o,1600+i*160,9700+i*40,'data-shake="1"')}).join('');
 
 const stage=document.getElementById('stage'), shk=document.getElementById('shk'), num=document.getElementById('num'), replay=document.getElementById('replay');
-const fit=()=>{const k=Math.max(innerWidth/1920,innerHeight/1080);stage.style.transform=`translate(-50%,-50%) scale(${k})`};
+const fit=()=>{const k=Math.min(innerWidth/1920,innerHeight/1080);stage.style.transform=`translate(-50%,-50%) scale(${k})`};
+
+/* edges match the slide's background, so the whole slide shows with no visible bars */
+(()=>{let last='';const edge=()=>{const r=stage.getBoundingClientRect();if(r.width<innerWidth-2||r.height<innerHeight-2){let el=document.elementFromPoint(Math.max(r.left+3,0),Math.max(r.top+3,0)),c='';while(el&&el!==document.documentElement){const b=getComputedStyle(el).backgroundColor;if(b&&b!=='transparent'&&!/rgba\(.*,\s*0\)$/.test(b)){c=b;break}el=el.parentElement}c=c||'#fff';if(c!==last){last=c;document.documentElement.style.background=document.body.style.background=c}}};setInterval(edge,150)})();
 addEventListener('resize',fit);fit();
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const OB=[0,1300,2600,4300,6000,7700,9400,11100,12800,14500,16200,17700,19300,20950,22000,24400,25700,26900,28200,29800,31400,31900,32450,32900,33800,34600,35100,36300,36900,38000,39400];
