@@ -74,7 +74,7 @@ The pitch advances on its own. Every spoken line runs about 2.0 to 2.6 words a s
 | 9 | 0:15.9 | 1.3 | Zoom in on FANTASTIC | She grabs FANTASTIC. |
 | 10a | 0:17.2 | 2.4 | Daniel and Maya with their bottles: the water they chose… | But the water they chose… |
 | 10b | 0:19.6 | 2.8 | The other GUD bottles fade in; IS ACTUALLY THE SAME! IT WAS [GUD logo]; every sticker peels off and floats | …is actually the same. It was GUD. |
-| 10c | 0:22.4 | 2.3 | Zoom into the logo; BAD appears inside in red, then GUD lights up: look twice | Look twice: BAD becomes GUD. |
+| 10c | 0:22.4 | 2.3 | Zoom into the logo: it lands filled in, BAD appears inside in red, then it switches to GUD: look twice | Look twice: BAD becomes GUD. |
 | 10d | 0:24.7 | 2.8 | choose to see the gud in everything. | Choose to see the gud in everything. |
 | 10e | 0:27.5 | 6.8 | Red screen, white words: #carrytheGUD + PUBLIC CAMPAIGN; four photos of the stickers out in the world fly out of the label; sticker drops; keep one, give one; join the movement: #seethegud | That's our public campaign: #carrytheGUD. Keep one. Give one to someone you see the good in. |
 | 11 | 0:34.3 | 3.8 | Blue screen, full TikTok starts; stickers land around it; blind taste test writes itself | *(TikTok)* |
@@ -141,4 +141,4 @@ Fonts load from Google Fonts, so stay online. Before presenting, test on the pre
 
 **Changing slide timing:** slide lengths are in `CUM` (milliseconds); slides listed in `CUT` have zero length and are skipped. Lines inside the long reveal scene are timed in the list just before `BEATS.forEach` in `play()`.
 
-**Assets added in this version:** `hook_voices.mp3`, `post1`–`4.jpg` (#carrytheGUD posts), `see1`–`4.jpg` (stickers out in the world), `logo_gud_solid.png`, `rN_plain.jpg`, `rN_stk.png`. The four side clips (`side_a`–`d.mp4`) were removed.
+**Assets added in this version:** `hook_voices.mp3`, `post1`–`4.jpg` (#carrytheGUD posts), `see1`–`4.jpg` (stickers out in the world), `logo_gud_solid.png` (white inside, for the stamp), `logo_gud_fill.png` (filled in, for the logo reveal), `rN_plain.jpg`, `rN_stk.png`. The four side clips (`side_a`–`d.mp4`) were removed.
