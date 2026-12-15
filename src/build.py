@@ -62,8 +62,8 @@ for i,p in enumerate(P[:1]):
       + svg(''.join(path(d,T+120+round(k*1000/len(SCN[i])),420 if len(d)>400 else 220,4 if len(d)>300 else 3) for k,d in enumerate(SCN[i])),'a rainy city street at the end of a long day' if i==0 else 'a sunny campus with trees and a columned building')
       + svg(weather,'rain cloud: a hard day' if i==0 else 'smiling sun: a great day')
       + f'<img class="person" data-a="rise" data-t="{T+100}" src="p/{p["key"]}.png" alt="{p["name"]}, one of our two personas" style="left:{X}px;width:{W}px;height:{H}px">'
-      + ''.join(f'<p class="abs note" data-a="write" data-t="{T+500+k*180}" style="left:{x}px;top:{y}px;--r:{r}deg">{s}</p>' for k,(s,x,y,r) in enumerate(p.get('notes',[])))
-      + f'<p class="abs mood" data-a="write" data-t="{T+650}" style="left:1230px;top:110px;width:520px">{p["mood"]}</p>'
+      + ''.join(f'<p class="abs note" data-a="write" data-t="{T+950+k*200}" style="left:{x}px;top:{y}px;--r:{r}deg">{s}</p>' for k,(s,x,y,r) in enumerate(p.get('notes',[])))
+      + f'<p class="abs mood" data-a="write" data-t="{T+900}" style="left:1230px;top:110px;width:520px">{p["mood"]}</p>'
       + ''.join(dood(n,x,y,bx_,T+550+k*250,420) for k,(n,(x,y,bx_)) in enumerate(zip(p['dd'],DPOS[i])))
       + f'<div class="abs" data-a="rise" data-t="{T+1700}" style="left:0;top:0;width:1920px;height:1080px;background:#fff"></div>'
       + (lambda cx: f'<div class="abs zw" data-a="zin" data-t="{T+3450}" style="left:0;top:0;width:1920px;height:1080px;transform-origin:{cx}px 600px;--tx:{960-cx}px;--ty:-30px">'
