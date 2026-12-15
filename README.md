@@ -6,7 +6,7 @@ An animated pitch for **GUD water**: purified, recycled Los Angeles water with m
 
 ## Modes
 - **Present** (default, or `?present`): clean, for the audience. No script bar, counter or hints; the cursor hides.
-- **Rehearse** (`?rehearse`, the default): shows the script bar with each speaker's name.
+- **Rehearse** (only with `?rehearse`): shows the script bar with each speaker's name.
 - Press P anytime to switch.
 
 ## Present it
