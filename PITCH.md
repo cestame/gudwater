@@ -28,7 +28,7 @@ GUD water is a water brand built on second looks. Every bottle wears a label tha
 
 ## Personas
 
-| | Daniel | Maya |
+| | Daniel | May |
 |---|---|---|
 | Demographics | 34 · male · South LA · household income about $45K | 22 · female · Boyle Heights · income under $25K |
 | Life | former mechanic, back in school, dad | first-gen architecture student, works shifts |
@@ -54,11 +54,11 @@ The pitch advances on its own, and the speaker's name shows in the script bar. E
 
 - **Daisy:** How’s your day going? See the good in it all.
 - **Sam:** Meet Daniel. His day? Horrible. He grabs HORRIBLE. It tells him: still GUD.
-- **Ledger:** Then Maya walks in. Her day? Fantastic. Same water, different mood. They keep the sticker.
+- **Ledger:** Then May walks in. Her day? Fantastic. Same water, different mood. They keep the sticker.
 - **Alana:** Most water sells a label. Peel it off, and 63% liked tap or couldn’t tell. Our labels? Things people misjudge. Look again: BAD becomes GUD.
 - **Ame:** In LA Magazine, on Metro, and on LA’s manholes. Which one gets you? Why manholes? Because GUD is LA’s recycled water. GUD things come from unexpected places.
 
-**As one story:** How’s your day going? Meet Daniel. His day? Horrible. He grabs HORRIBLE. It tells him: still GUD. Then Maya walks in. Her day? Fantastic. Same water, different mood. They keep the sticker. Most water sells a label. Peel it off, and 63% liked tap or couldn’t tell. Our labels? Things people misjudge. Look again: BAD becomes GUD. In LA Magazine, on Metro, and on LA’s manholes. Which one gets you? Why manholes? Because GUD is LA’s recycled water. GUD things come from unexpected places. See the good in it all.
+**As one story:** How’s your day going? Meet Daniel. His day? Horrible. He grabs HORRIBLE. It tells him: still GUD. Then May walks in. Her day? Fantastic. Same water, different mood. They keep the sticker. Most water sells a label. Peel it off, and 63% liked tap or couldn’t tell. Our labels? Things people misjudge. Look again: BAD becomes GUD. In LA Magazine, on Metro, and on LA’s manholes. Which one gets you? Why manholes? Because GUD is LA’s recycled water. GUD things come from unexpected places. See the good in it all.
 
 | # | Speaker | Starts | Secs | On screen | Say |
 |---|---|---|---|---|---|
@@ -69,10 +69,10 @@ The pitch advances on its own, and the speaker's name shows in the script bar. E
 | 5 | **Sam** | 0:07.4 | 2.2 | The aisle draws in; labels blurred | *(pause)* |
 | 6 | **Sam** | 0:09.6 | 2.2 | Zoom in: HORRIBLE | He grabs HORRIBLE. |
 | 7 | **Sam** | 0:11.8 | 2.6 | STILL GUD. + Daniel’s bubble | It tells him: still GUD. |
-| 8 | **Ledger** | 0:14.4 | 2.4 | Zoom out; Maya walks in | Then Maya walks in. |
+| 8 | **Ledger** | 0:14.4 | 2.4 | Zoom out; May walks in | Then May walks in. |
 | 9 | **Ledger** | 0:16.8 | 2.2 | Her reasons pop in | Her day? Fantastic. |
 | 10 | **Ledger** | 0:19.0 | 1.8 | Zoom in: FANTASTIC | *(pause)* |
-| 11 | **Ledger** | 0:20.8 | 2.2 | ALWAYS GUD. + Maya’s bubble | Same water, different mood. |
+| 11 | **Ledger** | 0:20.8 | 2.2 | ALWAYS GUD. + May’s bubble | Same water, different mood. |
 | 12 | **Ledger** | 0:23.0 | 1.9 | Stickers fly onto thermos and laptop | They keep the sticker. |
 | 13 | **Ledger** | 0:24.9 | 1.4 | carry the GUD. | *(pause)* |
 | 14 | **Alana** | 0:26.3 | 2.3 | Brand bottles plaster the screen | Most water sells a label. |
@@ -103,7 +103,7 @@ The pitch advances on its own, and the speaker's name shows in the script bar. E
 | Print ad, with where and when | Slides 22–23, on the same screen as the guerrilla photos |
 | Social media ad, with where and when | Slides 19–21 |
 | Guerrilla approach, with where and when | Slides 24–26 |
-| At least 2 personas with demographics | Daniel and Maya (slides 3–11) |
+| At least 2 personas with demographics | Daniel and May (slides 3–11) |
 | Make drinking reclaimed water attractive | People try it and like it before learning the source (slides 27–29) |
 | Appeal from disadvantaged to elite | Same water and labels in every neighborhood, from Boyle Heights to the Arts District; the luxury bottle wall shows the elite market |
 

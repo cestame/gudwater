@@ -42,7 +42,7 @@ SHELF=[('b3','GOOD','b'),('b2','BAD',''),('b1','HORRIBLE','r'),('b4','FANTASTIC'
 BX=[1330,1460,1590,1720]
 P=[dict(key='daniel',T=2600,name='Daniel',demo='34 · male · South LA · household income ~$45K · former mechanic, back in school · dad',pick=2,mood='long day.',
         reveal='STILL GUD.',says='finally, a water that gets my day.',line='“Taking longer. Still growing.”',dd=['tools','mug'],notes=[('soaked.',735,345,-6),('missed the bus.',1330,505,-4),('class ran late.',1540,265,5)]),
-   dict(key='maya',T=9400,name='Maya',demo='22 · female · Boyle Heights · income under $25K · first-gen architecture student · works shifts',pick=3,mood='best day ever.',
+   dict(key='maya',T=9400,name='May',demo='22 · female · Boyle Heights · income under $25K · first-gen architecture student · works shifts',pick=3,mood='best day ever.',
         reveal='ALWAYS GUD.',says='okay, it matches my mood!',line='“Quiet doesn’t mean I don’t care.”',dd=['chairs','headphones'])]
 AP,AI=SC.aisle()
 BXS=[487,802,1117,1432]
@@ -81,7 +81,7 @@ for i,p in enumerate(P[:1]):
       + f'<div class="abs bub" data-a="slap" data-t="{T+5650}" data-shake="1"><i></i>{p["says"]}</div>')
     out.append(scene(f'b{i+1}',T,T+6800,body))
 
-# ---- Maya: same aisle, continuous from Daniel ----
+# ---- May: same aisle, continuous from Daniel ----
 p=P[1]; T=p['T']; H=720; im=Image.open('p/maya.png'); iw,ih=im.size; W=round(iw*H/ih)
 ch,cf=BXS[2],BXS[3]
 spath=lambda d,sw=5: f'<path d="{d}" fill="none" stroke="#17171b" stroke-width="{sw}" stroke-linecap="round" stroke-linejoin="round"/>'
@@ -97,13 +97,13 @@ zoom=(f'<div class="abs zw" data-a="zin" data-t="{T+3450}" style="left:0;top:0;w
   + inner + '</div></div>')
 notes=[('aced her crit.',1180,170,-4),('sun’s out.',1610,300,5),('got the internship!',1250,900,-3)]
 intro=(f'<div class="abs" data-a="hide" data-t="{T+3450}" style="left:0;top:0;width:1920px;height:1080px">'
-  + f'<img class="abs" data-a="pop" data-t="{T+700}" src="p/maya.png" alt="Maya, our second persona" style="left:-60px;top:{1080-H}px;width:{W}px;height:{H}px">'
-  + f'<div class="abs ntag" data-a="rise" data-t="{T+800}"><p class="ptn">Maya</p><p class="pdn">{p["demo"]}</p></div>'
+  + f'<img class="abs" data-a="pop" data-t="{T+700}" src="p/maya.png" alt="May, our second persona" style="left:-60px;top:{1080-H}px;width:{W}px;height:{H}px">'
+  + f'<div class="abs ntag" data-a="rise" data-t="{T+800}"><p class="ptn">May</p><p class="pdn">{p["demo"]}</p></div>'
   + f'<div class="abs bub" data-a="slap" data-t="{T+1050}" data-shake="1" style="left:520px;top:300px"><i></i>best. day. ever.</div>'
   + ''.join(f'<p class="abs note" data-a="write" data-t="{T+1800+k*200}" style="left:{x}px;top:{y}px;--r:{r}deg;color:#E8A317">{s}</p>' for k,(s,x,y,r) in enumerate(notes))
   + '</div>')
 outro=(f'<div class="stk" style="left:1500px;top:560px;--r:7deg;transform:translateX(-50%) rotate(var(--r))"><div class="pill r" data-a="slap" data-t="{T+5150}" data-shake="2" style="font-size:80px;padding:18px 40px">{p["reveal"]}</div></div>'
-  + f'<img class="abs" data-a="pop" data-t="{T+5400}" src="p/maya.png" alt="Maya" style="left:-40px;top:{1080-560}px;width:{round(560*W/H)}px;height:560px">'
+  + f'<img class="abs" data-a="pop" data-t="{T+5400}" src="p/maya.png" alt="May" style="left:-40px;top:{1080-560}px;width:{round(560*W/H)}px;height:560px">'
   + f'<div class="abs bub" data-a="slap" data-t="{T+5650}" data-shake="1"><i></i>{p["says"]}</div>')
 out.append(f'<div id="b2" class="layer" data-a="out" data-t="{T+6800}"><div class="sin" style="background:#fff;transform:none" data-a="show" data-t="{T}">\n'+zoom+intro+outro+'\n</div></div>')
 # print
@@ -144,11 +144,11 @@ def person(key,X,H):
     im=Image.open(f'p/{key}.png'); W=round(im.size[0]*H/im.size[1]); return W
 Wd=person('daniel',0,720); Wm=person('maya',0,720)
 cgb=(f'<img class="abs" data-a="rise" data-t="{C0+80}" src="p/daniel.png" alt="Daniel" style="left:-63px;top:360px;width:{Wd}px;height:720px">'
-  + f'<img class="abs" data-a="rise" data-t="{C0+150}" src="p/maya.png" alt="Maya" style="left:1110px;top:360px;width:{Wm}px;height:720px">'
+  + f'<img class="abs" data-a="rise" data-t="{C0+150}" src="p/maya.png" alt="May" style="left:1110px;top:360px;width:{Wm}px;height:720px">'
   + f'<img class="abs real" data-a="drop" data-t="{C0+120}" src="r1.jpg" alt="Daniel’s empty HORRIBLE bottle" style="left:700px;top:330px;width:140px;height:372px">'
-  + f'<img class="abs real" data-a="drop" data-t="{C0+200}" src="r4.jpg" alt="Maya’s empty FANTASTIC bottle" style="left:880px;top:330px;width:140px;height:372px">'
+  + f'<img class="abs real" data-a="drop" data-t="{C0+200}" src="r4.jpg" alt="May’s empty FANTASTIC bottle" style="left:880px;top:330px;width:140px;height:372px">'
   + f'<div class="abs" style="left:168px;top:900px;--fx:{770-225}px;--fy:{560-975}px" data-a="fly" data-t="{C0+500}"><img src="s/0.png" alt="the wilted-daisy sticker, now on Daniel’s thermos" style="display:block;width:115px;height:143px;object-fit:contain;transform:rotate(-8deg)"></div>'
-  + f'<div class="abs" style="left:1600px;top:790px;--fx:{950-1675}px;--fy:{560-865}px" data-a="fly" data-t="{C0+650}"><img src="s/88.png" alt="the flower sticker, now on Maya’s laptop" style="display:block;width:150px;height:228px;object-fit:contain;transform:rotate(7deg)"></div>'
+  + f'<div class="abs" style="left:1600px;top:790px;--fx:{950-1675}px;--fy:{560-865}px" data-a="fly" data-t="{C0+650}"><img src="s/88.png" alt="the flower sticker, now on May’s laptop" style="display:block;width:150px;height:228px;object-fit:contain;transform:rotate(7deg)"></div>'
   + f'<p class="abs carry" data-a="write" data-t="{C0+900}">carry the GUD.</p>'
   + f'<div class="stk" style="left:960px;top:230px;--r:-3deg;transform:translateX(-50%) rotate(var(--r))"><div class="pill r" data-a="slap" data-t="{C0+1150}" data-shake="1" style="font-size:40px">a little reminder. everywhere you go.</div></div>')
 out.append(f'<div id="cg" class="layer" data-a="out" data-t="{C0+1500}"><div class="sin" style="background:#fff;overflow:hidden" data-a="in" data-t="{C0}">\n'+cgb+'\n</div></div>')
