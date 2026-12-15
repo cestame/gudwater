@@ -4,6 +4,11 @@ An animated Pecha Kucha pitch for **GUD water**: purified, recycled Los Angeles 
 
 **See the good in it all.**
 
+## Modes
+- **Present** (`?present`): clean, for the audience. No script bar, counter or hints; the cursor hides.
+- **Rehearse** (`?rehearse`): shows the script bar with each speaker's name.
+- Pick one on the start screen, or press P anytime to switch.
+
 ## Present it
 Open `index.html` in Chrome, press F for full screen, then click or press → to start. It plays on its own in 60 seconds (30 slides).
 
