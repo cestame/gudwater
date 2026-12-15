@@ -40,7 +40,7 @@ out.append('<div id="h0" class="layer" data-a="out" data-t="2600"><div class="si
   + '\n</div></div>')
 SHELF=[('b3','GOOD','b'),('b2','BAD',''),('b1','HORRIBLE','r'),('b4','FANTASTIC','b')]
 BX=[1330,1460,1590,1720]
-P=[dict(key='daniel',T=2600,name='Daniel',demo='34 · male · South LA · household income ~$45K · former mechanic, back in school · dad',pick=2,mood='long day.',
+P=[dict(key='daniel',T=2600,name='Tim',demo='34 · male · South LA · household income ~$45K · former mechanic, back in school · dad',pick=2,mood='long day.',
         reveal='STILL GUD.',says='finally, a water that gets my day.',line='“Taking longer. Still growing.”',dd=['tools','mug'],notes=[('soaked.',735,345,-6),('missed the bus.',1330,505,-4),('class ran late.',1540,265,5)]),
    dict(key='maya',T=9400,name='May',demo='22 · female · Boyle Heights · income under $25K · first-gen architecture student · works shifts',pick=3,mood='best day ever.',
         reveal='ALWAYS GUD.',says='okay, it matches my mood!',line='“Quiet doesn’t mean I don’t care.”',dd=['chairs','headphones'])]
@@ -81,7 +81,7 @@ for i,p in enumerate(P[:1]):
       + f'<div class="abs bub" data-a="slap" data-t="{T+5650}" data-shake="1"><i></i>{p["says"]}</div>')
     out.append(scene(f'b{i+1}',T,T+6800,body))
 
-# ---- May: same aisle, continuous from Daniel ----
+# ---- May: same aisle, continuous from Tim ----
 p=P[1]; T=p['T']; H=720; im=Image.open('p/maya.png'); iw,ih=im.size; W=round(iw*H/ih)
 ch,cf=BXS[2],BXS[3]
 spath=lambda d,sw=5: f'<path d="{d}" fill="none" stroke="#17171b" stroke-width="{sw}" stroke-linecap="round" stroke-linejoin="round"/>'
@@ -143,11 +143,11 @@ C0=16200
 def person(key,X,H): 
     im=Image.open(f'p/{key}.png'); W=round(im.size[0]*H/im.size[1]); return W
 Wd=person('daniel',0,720); Wm=person('maya',0,720)
-cgb=(f'<img class="abs" data-a="rise" data-t="{C0+80}" src="p/daniel.png" alt="Daniel" style="left:-63px;top:360px;width:{Wd}px;height:720px">'
+cgb=(f'<img class="abs" data-a="rise" data-t="{C0+80}" src="p/daniel.png" alt="Tim" style="left:-63px;top:360px;width:{Wd}px;height:720px">'
   + f'<img class="abs" data-a="rise" data-t="{C0+150}" src="p/maya.png" alt="May" style="left:1110px;top:360px;width:{Wm}px;height:720px">'
-  + f'<img class="abs real" data-a="drop" data-t="{C0+120}" src="r1.jpg" alt="Daniel’s empty HORRIBLE bottle" style="left:700px;top:330px;width:140px;height:372px">'
+  + f'<img class="abs real" data-a="drop" data-t="{C0+120}" src="r1.jpg" alt="Tim’s empty HORRIBLE bottle" style="left:700px;top:330px;width:140px;height:372px">'
   + f'<img class="abs real" data-a="drop" data-t="{C0+200}" src="r4.jpg" alt="May’s empty FANTASTIC bottle" style="left:880px;top:330px;width:140px;height:372px">'
-  + f'<div class="abs" style="left:168px;top:900px;--fx:{770-225}px;--fy:{560-975}px" data-a="fly" data-t="{C0+500}"><img src="s/0.png" alt="the wilted-daisy sticker, now on Daniel’s thermos" style="display:block;width:115px;height:143px;object-fit:contain;transform:rotate(-8deg)"></div>'
+  + f'<div class="abs" style="left:168px;top:900px;--fx:{770-225}px;--fy:{560-975}px" data-a="fly" data-t="{C0+500}"><img src="s/0.png" alt="the wilted-daisy sticker, now on Tim’s thermos" style="display:block;width:115px;height:143px;object-fit:contain;transform:rotate(-8deg)"></div>'
   + f'<div class="abs" style="left:1600px;top:790px;--fx:{950-1675}px;--fy:{560-865}px" data-a="fly" data-t="{C0+650}"><img src="s/88.png" alt="the flower sticker, now on May’s laptop" style="display:block;width:150px;height:228px;object-fit:contain;transform:rotate(7deg)"></div>'
   + f'<p class="abs carry" data-a="write" data-t="{C0+900}">carry the GUD.</p>'
   + f'<div class="stk" style="left:960px;top:230px;--r:-3deg;transform:translateX(-50%) rotate(var(--r))"><div class="pill r" data-a="slap" data-t="{C0+1150}" data-shake="1" style="font-size:40px">a little reminder. everywhere you go.</div></div>')

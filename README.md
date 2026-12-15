@@ -24,7 +24,7 @@ See **PITCH.md** for the brand, script, brief checklist and rebuild notes.
 
 ## Flow
 1. how's your day going? (hook)
-2. Daniel's horrible day → the aisle → HORRIBLE → STILL GUD.
+2. Tim's horrible day → the aisle → HORRIBLE → STILL GUD.
 3. May walks into the same aisle → FANTASTIC → ALWAYS GUD.
 4. Most water sells you a label → 63% of blind tasters liked tap or couldn't tell (DC Water)
 5. Our labels: the four characters, BAD hidden inside GUD
