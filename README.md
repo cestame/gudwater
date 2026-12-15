@@ -10,7 +10,7 @@ An animated Pecha Kucha pitch for **GUD water**: purified, recycled Los Angeles 
 - Pick one on the start screen, or press P anytime to switch.
 
 ## Present it
-Open `index.html` in Chrome, press F for full screen, then click or press → to start. It plays on its own in 60 seconds (30 slides).
+Open `index.html` (or https://gudwater.vercel.app) in Chrome, pick Present or Rehearse, then press → (or space) when you are ready. Clicking the screen does not start it. It plays on its own in 60 seconds (30 slides).
 
 - Space: pause / resume
 - ← →: skip back / forward
